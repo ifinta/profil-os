@@ -1,0 +1,218 @@
+/* Register the local TrueType font */
+@font-face {
+    font-family: 'Jomolhari';
+    src: url('Jomolhari-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'NotoSerifJP';
+    src: url('NotoSerifJP-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'NotoSerifMyanmar';
+    src: url('NotoSerifMyanmar-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* Firefox sometimes only picks up the font if it's in the global font stack */
+body {
+    font-family: sans-serif, 'Jomolhari', 'NotoSerifJP', 'NotoSerifMyanmar';
+}
+
+* {
+    /* This allows the font to be used as a fallback everywhere */
+    font-family: inherit; 
+}
+
+/* Force Firefox to render the dropdown with the web font */
+/* Force the font onto all option tags globally */
+option, select {
+    -moz-appearance: none !important; /* Disables the native system-widget look */
+    font-family: 'Jomolhari', 'NotoSerifJP', 'NotoSerifMyanmar', sans-serif !important;
+}
+
+.tibetan-container {
+    font-family: 'Jomolhari', serif;
+    font-size: 1.4rem;    /* Tibetan looks better slightly larger */
+    line-height: 1.8;     /* Vital for vertical stacks */
+    color: #333;
+}
+
+.tibetan-container select,
+.tibetan-container button,
+.tibetan-container input,
+.tibetan-container textarea,
+.tibetan-container option {
+    font-family: 'Jomolhari', serif !important;
+    font-weight: normal !important; /* Jomolhari usually doesn't have a Bold weight */
+    font-size: 1.2rem !important; /* Ensure options are large enough to read */
+    line-height: 1.6 !important;   /* Maintain good spacing in dropdowns */
+    color: #333 !important;
+}
+
+/* Ensure the select and every option inside it uses the font */
+select.tibetan-container, 
+select.tibetan-container option,
+option.always-tibetan {
+    font-family: 'Jomolhari', serif !important;
+}
+
+/* Firefox-specific fix for the dropdown list */
+@-moz-document url-prefix() {
+    select.tibetan-container {
+        font-family: 'Jomolhari', serif !important;
+    }
+}
+
+/* Fix for some mobile browsers that need explicit targeting */
+.tibetan-container select {
+    font-family: 'Jomolhari', serif !important;
+    appearance: none; /* Optional: helps some browsers style the font better */
+}
+
+/* ── Custom select component ── */
+.custom-select-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.custom-select-trigger {
+    width: 100%;
+    padding: 10px 14px;
+    border: 2px solid #667eea;
+    border-radius: 8px;
+    font-size: 1em;
+    color: #333;
+    background: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.click-away-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 99;
+}
+
+.custom-options-list {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    margin: 4px 0 0;
+    padding: 0;
+    list-style: none;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 100;
+    overflow: hidden;
+}
+
+.custom-option {
+    padding: 10px 14px;
+    cursor: pointer;
+    color: #333;
+    font-size: 1em;
+}
+
+.custom-option:hover {
+    background: #f0f0ff;
+}
+
+.always-tibetan {
+    font-family: 'Jomolhari', serif;
+}
+
+.japanese-container {
+    font-family: 'NotoSerifJP', serif;
+    font-size: 1.4rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.japanese-container select,
+.japanese-container button,
+.japanese-container input,
+.japanese-container textarea,
+.japanese-container option {
+    font-family: 'NotoSerifJP', serif !important;
+    font-weight: normal !important;
+    font-size: 1.2rem !important;
+    line-height: 1.6 !important;
+    color: #333 !important;
+}
+
+select.japanese-container,
+select.japanese-container option,
+option.always-japanese {
+    font-family: 'NotoSerifJP', serif !important;
+}
+
+@-moz-document url-prefix() {
+    select.japanese-container {
+        font-family: 'NotoSerifJP', serif !important;
+    }
+}
+
+.japanese-container select {
+    font-family: 'NotoSerifJP', serif !important;
+    appearance: none;
+}
+
+.always-japanese {
+    font-family: 'NotoSerifJP', serif;
+}
+
+.burmese-container {
+    font-family: 'NotoSerifMyanmar', serif;
+    font-size: 1.4rem;
+    line-height: 1.8;
+    color: #333;
+}
+
+.burmese-container select,
+.burmese-container button,
+.burmese-container input,
+.burmese-container textarea,
+.burmese-container option {
+    font-family: 'NotoSerifMyanmar', serif !important;
+    font-weight: normal !important;
+    font-size: 1.2rem !important;
+    line-height: 1.6 !important;
+    color: #333 !important;
+}
+
+select.burmese-container,
+select.burmese-container option,
+option.always-burmese {
+    font-family: 'NotoSerifMyanmar', serif !important;
+}
+
+@-moz-document url-prefix() {
+    select.burmese-container {
+        font-family: 'NotoSerifMyanmar', serif !important;
+    }
+}
+
+.burmese-container select {
+    font-family: 'NotoSerifMyanmar', serif !important;
+    appearance: none;
+}
+
+.always-burmese {
+    font-family: 'NotoSerifMyanmar', serif;
+}

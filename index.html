@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Istvan Finta - </title>
+    
+    <!-- PWA Manifest and Theme -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#17a2b8">
+    
+    <!-- iOS PWA Support -->
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-title" content="Profil">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    
+    <link rel="preload" as="image" href="icon-512.png">
+    <link rel="preload" as="image" href="favicon.ico">
+    <link rel="preload" as="image" href="icon.svg">
+    <link rel="preload" as="image" href="photo.png">
+
+<!--    <link rel="stylesheet" href="main.css">
+    <link rel="preload" href="Jomolhari-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="NotoSerifJP-Regular.ttf" as="font" type="font/ttf" crossorigin>
+    <link rel="preload" href="NotoSerifMyanmar-Regular.ttf" as="font" type="font/ttf" crossorigin>
+-->
+    <link rel="preload" as="script" href="/profil/assets/profil-dxh3a5c68d8ea81e8d0.js" crossorigin>
+</head>
+<body>
+    <div id="sw-update-banner" style="display:none; position:fixed; top:0; left:0; width:100%;
+ background:#17a2b8; color:#fff; text-align:center; padding:18px 10px; z-index:99000;
+ font-family:sans-serif; font-size:1.15rem; box-shadow:0 2px 8px rgba(0,0,0,0.25);">
+        <span>A new version is available.</span>
+        <button id="sw-refresh-btn" style="margin-left:16px; padding:8px 28px; font-size:1.1rem;
+ border:none; border-radius:6px; background:#fff; color:#17a2b8; font-weight:bold;
+ cursor:pointer;">Refresh</button>
+    </div>
+
+    <!-- Hints modal shown before refresh -->
+    <div id="hints-modal" style="display:none; position:fixed; inset:0; z-index:99999;
+ background:rgba(0,0,0,0.5); font-family:sans-serif;">
+        <div style="position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
+ background:#fff; border-radius:12px; padding:28px 32px; max-width:420px; width:90%;
+ box-shadow:0 8px 32px rgba(0,0,0,0.25); color:#333; line-height:1.6;">
+            <h3 style="margin:0 0 14px; color:#17a2b8;">What's new</h3>
+            <div id="hints-content" style="max-height:60vh; overflow-y:auto;">
+                <!-- Add new hints at the TOP. Each hint needs a data-version UTC date string (YYYY-MM-DDTHH:MMZ). --> 
+                I greet everybody.
+                <br/>
+                <br/>
+<!--                <div class="hint" data-version="2026-03-20T17:41Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-20 17:41 UTC</b><br>
+                    Some languages were removed. The QR code on the PDF now contains the actual settings. This modal is now shown after updates to highlight new features.
+                </div>
+                <div class="hint" data-version="2026-03-20T17:48Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-20 17:48 UTC</b><br>
+                    The modal now shows hints about new features after each update. This modal under test just now.
+                </div>
+                <div class="hint" data-version="2026-03-24T11:24Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-24 11:24 UTC</b><br>
+                    A new country and role was added. Private Teacher in the USA, Hungary since 2024- (but in really in the whole globe :) A homeless teacher in Hungary called earlier Vándordeák :) I am a Garabonciás also :D
+                </div>
+                <div class="hint" data-version="2026-03-24T17:10Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-24 17:10 UTC</b><br>
+                    A new language added - and we test all the languages again. Myanmar uses for this characters palm leafs to paint they! Top idea. If You get tofu, then you should refresh the page or reset the App. The issue under retest in different platforms. Many THANKs for every my followers for the hints.
+                </div>
+                <div class="hint" data-version="2026-03-26T13:51Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-26 13:51 UTC</b><br>
+                    A lot language removed again, but it is passible to use it again, any time. The pattern was tested, and has no known issues. The downloading time of the page was on my iPhone to much.
+                </div>
+                <div class="hint" data-version="2026-03-27T15:04Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-27 15:04 UTC</b><br>
+                    It was added a new role: idea creator or muse. Added also a new hobby: whistening.
+                </div>
+-->             <div class="hint" data-version="2026-03-27T16:27Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-27 16:27 UTC</b><br>
+                    It was added a new group to main attributes: weaknesses.
+                </div>
+                <div class="hint" data-version="2026-03-28T18:15Z">
+                    <b style="color:#888; font-size:0.85em;">2026-03-28 18:15 UTC</b><br>
+                    Weeknesses not selectable more, it will be a modal shown with some hints if somebody clicks it.
+                </div>
+                <div class="hint" data-version="2026-04-10T19:05Z">
+                    <b style="color:#888; font-size:0.85em;">2026-04-10 19:05 UTC</b><br>
+                    Vortexledger was added as Organisation. It is the LIFE in our Solarsystem :) check zsozso.info/contacts :D The Bitnök projects was also detailed.
+                </div>
+                <div class="hint" data-version="2026-04-11T09:44Z">
+                    <b style="color:#888; font-size:0.85em;">2026-04-11 09:44 UTC</b><br>
+                    A filtering issue was corrected. A hint added to filter page to support the user.
+                </div>
+                <div class="hint" data-version="2026-04-14T10:02Z">
+                    <b style="color:#888; font-size:0.85em;">2026-04-14 10:02 UTC</b><br>
+                    The filtering logic and the hint on filter page was changed a little.
+                </div>
+                <br/>
+                Have a nice day!<br/>
+                ifinta from Europe, 2026-04-14
+            </div>
+            <div style="text-align:right; margin-top:18px;">
+                <button id="hints-refresh-btn" style="padding:10px 28px; font-size:1rem;
+ font-weight:bold; border:none; border-radius:6px; background:#17a2b8; color:#fff;
+ cursor:pointer;">OK</button>
+            </div>
+        </div>
+    </div>
+    <div id="main"></div>
+    <script>
+        if ( document.getElementById('spinner') && 'serviceWorker' in navigator) {
+            // bootloader logic: ensure SW is registered and controlling the page, then reload if needed
+            if ('serviceWorker' in navigator) {
+                function hardReload() {
+                     if (navigator.serviceWorker.controller) doReload();
+                
+                     // Wait for work to finish, then schedule the next one
+                     setTimeout(tick, 100);
+                }
+
+                if (window.location.pathname.slice(-1) !== '/') {
+                     window.location.replace(window.location.pathname + '/' + window.location.search + window.location.hash);
+                } else if (navigator.serviceWorker.controller) {
+                    window.location.reload();
+                } else {
+                    var reloading = false;
+                    function doReload() {
+                        if (reloading) return;
+                        reloading = true;
+                        window.location.reload();
+                    }
+                    navigator.serviceWorker.addEventListener('controllerchange', doReload);
+                    navigator.serviceWorker.register('sw.js', { scope: '/profil/', updateViaCache: 'none' });
+                    hardReload();
+                }
+            }
+        } else if ('serviceWorker' in navigator) {
+            // main index.html logic: check updates and show update banner if needed
+            function tick() {
+                console.log("[App] tick");
+                if ('serviceWorker' in navigator) {
+                    navigator.serviceWorker.ready.then(reg => reg.update());
+                }
+                
+                // Wait for work to finish, then schedule the next one
+                setTimeout(tick, 10000);
+            }
+
+            var _swRefreshing = false;
+            console.log('[App] serviceWorker in navigator');
+
+            // Show the update banner with a manual Refresh button
+            function _showRefreshBanner() {
+                if (_swRefreshing) return;
+                _swRefreshing = true;
+                var banner = document.getElementById('sw-update-banner');
+                if (banner) banner.style.display = 'block';
+                else console.log('[App] no sw-update-banner');
+            }
+
+            // Wire up the Refresh button — set flag and reload
+            document.getElementById('sw-refresh-btn').addEventListener('click', function() {
+                console.log('[App] setting hints flag and reloading...');
+                localStorage.setItem('profil_show_hints', '1');
+                window.location.reload();
+            });
+
+            // Listen for update signal from the Service Worker
+            navigator.serviceWorker.addEventListener('message', function(event) {
+                if (event.data?.type === '__PROFIL_SW_UPDATED') {
+                    console.log('[App] update signal — showing Refresh banner');
+                    _showRefreshBanner();
+                }
+            });
+
+            //  When a new Service Worker takes control, show the Refresh banner
+            //  instead of auto-reloading (which can white-screen on PWA).
+            navigator.serviceWorker.addEventListener('controllerchange', function() {
+                console.log('[App] new Service Worker took control — showing Refresh banner');
+                _showRefreshBanner();
+            });
+
+            // Register (not re-register) the SW.
+            // updateViaCache:'none' ensures the browser always fetches sw.js
+            // from the network, bypassing any HTTP cache or file lock.
+            navigator.serviceWorker.register('sw.js', {
+                scope: '/profil/',
+                updateViaCache: 'none'
+            }).then(function(reg) {
+                console.log('[App] Service Worker registered, scope:', reg.scope);
+            }).catch(function(err) {
+                console.log('[App] Service Worker registration failed:', err.message || err);
+            });
+
+            // Start the loop
+            tick();
+
+            // After reload: check if we should show the hints modal
+            if (localStorage.getItem('profil_show_hints') === '1') {
+                localStorage.removeItem('profil_show_hints');
+                // Find hints newer than last seen version
+                var lastSeen = localStorage.getItem('profil_hints_seen') || '1970-01-01T00:00';
+                var hints = document.querySelectorAll('#hints-content .hint');
+                var hasNew = false;
+                var newest = lastSeen;
+                hints.forEach(function(el) {
+                    var v = el.getAttribute('data-version') || '';
+                    if (v > lastSeen) {
+                        hasNew = true;
+                        if (v > newest) newest = v;
+                    } else {
+                        el.style.display = 'none';
+                    }
+                });
+                if (hasNew) {
+                    document.getElementById('hints-modal').style.display = 'block';
+                    // Mark newest as seen when user dismisses
+                    document.getElementById('hints-refresh-btn').addEventListener('click', function() {
+                        localStorage.setItem('profil_hints_seen', newest);
+                        document.getElementById('hints-modal').style.display = 'none';
+                    });
+                }
+            }
+        } else {
+            document.body.innerHTML = '<p>Service Workers are not supported in this browser.</p>';
+        }
+    </script>
+</body>
+</html>

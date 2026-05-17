@@ -1,0 +1,8 @@
+[application]
+# Az assets könyvtárban vannak a nem-Rust forrású fájlok (icon, sw.js, manifest.json)
+# A Dioxus ezeket bemásolja a build output-ba.
+# A public könyvtárat az index.html-lel együtt szintén ide rakja.
+
+[web.app]
+# GitHub Pages: https://ifinta.github.io/profil/
+base_path = "profil"
