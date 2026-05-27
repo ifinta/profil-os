@@ -99,6 +99,7 @@ impl UiI18n for JapaneseUi {
             "bitnok" => "Bitnök（2011–2024.05.08）",
             "telekom" => "Telekom（2022–2024）",
             "freelancer" => "フリーランス（2024–2025）",
+                        "vortexledger" => "Vortexledger (2018–)",
             // Certificates
             "cert_diploma" => "大学卒業証書",
             "cert_pm" => "PM資格（PMCC）",
@@ -127,6 +128,7 @@ impl UiI18n for JapaneseUi {
             "wk_bitnok" => "Bitnök（2011–2024.05.08）",
             "wk_telekom" => "Telekom（2022–2024）",
             "wk_freelancer" => "フリーランス（2024–2025）",
+                        "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "管理者",
             "jr_sw_dev" => "ソフトウェア開発者",
@@ -136,6 +138,10 @@ impl UiI18n for JapaneseUi {
             "jr_test_dev" => "テスト開発者",
             "jr_project_mgr" => "プロジェクトマネージャー",
             "jr_tutor" => "個人教師",
+                        "jr_idea_creator" => "アイデア創案者",
+            "jr_investor" => "投資家",
+            "jr_trader" => "トレーダー",
+            "jr_moderator" => "モデレーター",
             // Projects (Sankey)
             "pj_labor" => "研究所",
             "pj_erp_system" => "ERPシステム",
@@ -171,6 +177,12 @@ impl UiI18n for JapaneseUi {
             "pj_georoute" => "GIS GeoRoute",
             "pj_ref1" => "Open Ledger指導（ハンガリー語）",
             "pj_ref2" => "暗号通貨指導（英語）",
+                        "pj_phase1_genesis" => "ビットコイン創世記",
+            "pj_phase2_altcoins" => "NXT、NEM、Horizon",
+            "pj_phase3_iota" => "IOTA創設期",
+            "pj_phase4_rwa" => "Curtly、Byteball、RWA",
+            "pj_phase5_space" => "Vortexledger創世記",
+            "pj_phase6_stellar" => "Stellar Soroban と ZSOZSO",
             // Expertise (Sankey)
             "ex_admin" => "管理",
             "ex_c_win" => "C win/GUI",
@@ -219,6 +231,7 @@ impl UiI18n for JapaneseUi {
             "tl_java_sdk" => "Sun Java SDK",
             "tl_structured_text" => "Structured Text / LASAL",
             "tl_node_js" => "Node.js",
+                        "tl_digital_skills" => "幅広いデジタルスキル",
             _ => "",
         }
     }
@@ -259,6 +272,7 @@ impl UiI18n for JapaneseUi {
             "bitnok" => "ブロックチェーンプロジェクト管理 — VortexLedger",
             "telekom" => "GIS / GeoRoute管理",
             "freelancer" => "フリーランス参考作品\nsuperprof.hu, superprof.com",
+                        "vortexledger" => "分散型中央銀行 — ZSOZSO, CYBERFORINT",
             "cert_diploma" => "工学学位",
             "cert_pm" => "プロジェクト管理資格 — PMCC",
             "cert_sql" => "データベースおよびSQL基礎コース",
@@ -286,6 +300,7 @@ impl UiI18n for JapaneseUi {
             "wk_bitnok" => "ブロックチェーンプロジェクト管理 — VortexLedger",
             "wk_telekom" => "GIS / GeoRoute管理",
             "wk_freelancer" => "フリーランス参考作品",
+                        "wk_vortexledger" => "分散型中央銀行 — ZSOZSO, CYBERFORINT",
             // Job role hints
             "jr_admin" => "MOL、Bäko-Hungaria、Telekom",
             "jr_sw_dev" => "Teamcom、Vilati、Mediso、Bosch、Porsche、Sigmatek",
@@ -295,6 +310,10 @@ impl UiI18n for JapaneseUi {
             "jr_test_dev" => "Bosch — パワーウィンドウ、トラックボディコンピュータ",
             "jr_project_mgr" => "Bitnök — Vortexledger",
             "jr_tutor" => "フリーランス — superprof.hu, superprof.com",
+                        "jr_idea_creator" => "Bitnök — Vortexledger",
+            "jr_investor" => "Bitnök — Vortexledger",
+            "jr_trader" => "Bitnök — Vortexledger",
+            "jr_moderator" => "Vortexledger",
             // Project hints
             "pj_labor" => "MOL AG — 研究所システム",
             "pj_erp_system" => "Bäko-Hungaria — 企業リソース計画",
@@ -330,6 +349,12 @@ impl UiI18n for JapaneseUi {
             "pj_georoute" => "Telekom — GIS/GeoRoute管理",
             "pj_ref1" => "フリーランス — ハンガリー人個人教師\nhttps://www.superprof.hu/udvozlom-open-ledger-tehat-nyitott-fokonyvek-kezelesere-tanitanam-magyarul-bitcointalk-org-egy-regi-tagja.html",
             "pj_ref2" => "フリーランス — アメリカでの個人教師\nhttps://www.superprof.com/help-you-cryptocurrency-world-any-questions-this-business-since-2011.html",
+                        "pj_phase1_genesis" => "Bitnök — Bitcoinの発見、Greencoin PoWへの批評、マイニング https://bitcointalk.org/index.php?topic=54222.0",
+            "pj_phase2_altcoins" => "Bitnök — NXT、NEM、Horizon（エストニアのブロックチェーン公証実験）",
+            "pj_phase3_iota" => "Bitnök — IOTA Foundation創設メンバー、M2M決済、DAG",
+            "pj_phase4_rwa" => "Bitnök — Curtly短縮ブロックチェーン、Byteball EMERALD と CHARM のRWAトークン",
+            "pj_phase5_space" => "Vortexledger — Vortexledger構想、3+D、NASA Titan、金星生命、カイパーベルト",
+            "pj_phase6_stellar" => "Vortexledger — Stellar Soroban、ZSOZSOユーティリティトークン、CYBERFORINT分散通貨 https://zsozso.info/pre-history.html",
             // Expertise hints
             "ex_admin" => "MOL、Bäko-Hungaria、Telekom",
             "ex_c_win" => "Teamcom、Mediso — Windowsデスクトップアプリケーション",
@@ -378,6 +403,7 @@ impl UiI18n for JapaneseUi {
             "tl_java_sdk" => "Vilati — Java Native Interface",
             "tl_structured_text" => "Sigmatek — 産業用コントローラプログラミング",
             "tl_node_js" => "Bitnök — オープン台帳ツール",
+                        "tl_digital_skills" => "Bitnök, Vortexledger — ブロックチェーンと経済全体にわたる幅広いデジタルスキル",
             _ => "",
         }
     }

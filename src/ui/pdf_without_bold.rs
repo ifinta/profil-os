@@ -11,6 +11,7 @@ pub fn generate_pdf(s: &AppState, i18n: &dyn UiI18n, lang: Language) {
     let (font_file, font_family_name) = match lang {
         Language::Japanese => ("NotoSerifJP-Regular.ttf", "NotoSerifJP"),
         Language::Burmese => ("NotoSerifMyanmar-Regular.ttf", "NotoSerifMyanmar"),
+        Language::Vietnamese => ("BeVietnamPro-Regular.ttf", "BeVietnamPro"),
         _ => ("Jomolhari-Regular.ttf", "Jomolhari"),
     };
 

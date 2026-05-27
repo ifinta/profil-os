@@ -99,6 +99,7 @@ impl UiI18n for FrenchUi {
             "bitnok" => "Bitnök (2011–2024.05.08)",
             "telekom" => "Telekom (2022–2024)",
             "freelancer" => "Freelance (2024–2025)",
+                        "vortexledger" => "Vortexledger (2018–)",
             // Certificates
             "cert_diploma" => "Diplôme universitaire",
             "cert_pm" => "Certificat PM (PMCC)",
@@ -127,6 +128,7 @@ impl UiI18n for FrenchUi {
             "wk_bitnok" => "Bitnök (2011–2024.05.08)",
             "wk_telekom" => "Telekom (2022–2024)",
             "wk_freelancer" => "Freelance (2024–2025)",
+                        "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Administrateur",
             "jr_sw_dev" => "Développeur logiciel",
@@ -136,6 +138,10 @@ impl UiI18n for FrenchUi {
             "jr_test_dev" => "Développeur de tests",
             "jr_project_mgr" => "Chef de projet",
             "jr_tutor" => "Professeur particulier",
+                        "jr_idea_creator" => "Créateur d'idées",
+            "jr_investor" => "Investisseur",
+            "jr_trader" => "Trader",
+            "jr_moderator" => "Modérateur",
             // Projects (Sankey)
             "pj_labor" => "Laboratoire",
             "pj_erp_system" => "Système ERP",
@@ -171,6 +177,12 @@ impl UiI18n for FrenchUi {
             "pj_georoute" => "GIS GeoRoute",
             "pj_ref1" => "Cours Open Ledger (hongrois)",
             "pj_ref2" => "Cours Crypto (anglais)",
+                        "pj_phase1_genesis" => "Genèse du Bitcoin",
+            "pj_phase2_altcoins" => "NXT, NEM et Horizon",
+            "pj_phase3_iota" => "Période fondatrice d'IOTA",
+            "pj_phase4_rwa" => "Curtly, Byteball et RWA",
+            "pj_phase5_space" => "Genèse de Vortexledger",
+            "pj_phase6_stellar" => "Stellar Soroban et ZSOZSO",
             // Expertise (Sankey)
             "ex_admin" => "Administration",
             "ex_c_win" => "C win/GUI",
@@ -219,6 +231,7 @@ impl UiI18n for FrenchUi {
             "tl_java_sdk" => "Sun Java SDK",
             "tl_structured_text" => "Structured Text / LASAL",
             "tl_node_js" => "Node.js",
+                        "tl_digital_skills" => "Compétences numériques étendues",
             _ => "",
         }
     }
@@ -261,6 +274,7 @@ impl UiI18n for FrenchUi {
             "bitnok" => "Gestion de projet blockchain — VortexLedger",
             "telekom" => "GIS / GeoRoute administration",
             "freelancer" => "Travaux de référence freelance — superprof.hu, superprof.com",
+                        "vortexledger" => "Banque centrale distribuée — ZSOZSO, CYBERFORINT",
             "cert_diploma" => "Diplôme universitaire d'ingénieur",
             "cert_pm" => "Certificat de gestion de projet — PMCC",
             "cert_sql" => "Cours de fondamentaux bases de données et SQL",
@@ -288,6 +302,7 @@ impl UiI18n for FrenchUi {
             "wk_bitnok" => "Gestion de projet blockchain — VortexLedger",
             "wk_telekom" => "GIS / GeoRoute administration",
             "wk_freelancer" => "Travaux de référence freelance",
+                        "wk_vortexledger" => "Banque centrale distribuée — ZSOZSO, CYBERFORINT",
             // Job role hints
             "jr_admin" => "MOL, Bäko-Hungaria, Telekom",
             "jr_sw_dev" => "Teamcom, Vilati, Mediso, Bosch, Porsche, Sigmatek",
@@ -297,6 +312,10 @@ impl UiI18n for FrenchUi {
             "jr_test_dev" => "Bosch — Lève-vitre, Ordinateur de bord camion",
             "jr_project_mgr" => "Bitnök — Vortexledger",
             "jr_tutor" => "Freelance — superprof.hu, superprof.com",
+                        "jr_idea_creator" => "Bitnök — Vortexledger",
+            "jr_investor" => "Bitnök — Vortexledger",
+            "jr_trader" => "Bitnök — Vortexledger",
+            "jr_moderator" => "Vortexledger",
             // Project hints
             "pj_labor" => "MOL AG — système de laboratoire",
             "pj_erp_system" => "Bäko-Hungaria — planification des ressources d'entreprise",
@@ -332,6 +351,12 @@ impl UiI18n for FrenchUi {
             "pj_georoute" => "Telekom — administration GIS/GeoRoute",
             "pj_ref1" => "Freelance — professeur particulier hongrois — https://www.superprof.hu/udvozlom-open-ledger-tehat-nyitott-fokonyvek-kezelesere-tanitanam-magyarul-bitcointalk-org-egy-regi-tagja.html",
             "pj_ref2" => "Freelance — professeur particulier en Amérique — https://www.superprof.com/help-you-cryptocurrency-world-any-questions-this-business-since-2011.html",
+                        "pj_phase1_genesis" => "Bitnök — découverte du Bitcoin, critique du PoW Greencoin, minage https://bitcointalk.org/index.php?topic=54222.0",
+            "pj_phase2_altcoins" => "Bitnök — NXT, NEM, Horizon (expérience notariale blockchain estonienne)",
+            "pj_phase3_iota" => "Bitnök — membre fondateur de l'IOTA Foundation, paiement M2M, DAG",
+            "pj_phase4_rwa" => "Bitnök — blockchain courte Curtly, tokens RWA Byteball EMERALD et CHARM",
+            "pj_phase5_space" => "Vortexledger — concept Vortexledger, 3+D, NASA Titan, vie sur Vénus, ceinture de Kuiper",
+            "pj_phase6_stellar" => "Vortexledger — Stellar Soroban, token utilitaire ZSOZSO, monnaie distribuée CYBERFORINT https://zsozso.info/pre-history.html",
             // Expertise hints
             "ex_admin" => "MOL, Bäko-Hungaria, Telekom",
             "ex_c_win" => "Teamcom, Mediso — applications de bureau Windows",
@@ -380,6 +405,7 @@ impl UiI18n for FrenchUi {
             "tl_java_sdk" => "Vilati — Java Native Interface",
             "tl_structured_text" => "Sigmatek — programmation de contrôleurs industriels",
             "tl_node_js" => "Bitnök — outils de registre ouvert",
+                        "tl_digital_skills" => "Bitnök, Vortexledger — compétences numériques étendues en blockchain et économie",
             _ => "",
         }
     }

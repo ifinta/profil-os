@@ -14,6 +14,7 @@ pub enum Language {
     Japanese,
     Tibetan,
     Burmese,
+    Vietnamese,
 }
 
 impl Language {
@@ -30,6 +31,7 @@ impl Language {
             Language::Japanese => "japanese",
             Language::Tibetan => "tibetan",
             Language::Burmese => "burmese",
+            Language::Vietnamese => "vietnamese",
         }
     }
 
@@ -46,6 +48,7 @@ impl Language {
             "japanese" => Some(Language::Japanese),
             "tibetan" => Some(Language::Tibetan),
             "burmese" => Some(Language::Burmese),
+            "vietnamese" => Some(Language::Vietnamese),
             _ => None,
         }
     }

@@ -16,7 +16,7 @@ DRY=false
 [[ "${1:-}" == "--dry" ]] && DRY=true
 
 # ── 1. Generate CACHE_NAME ────────────────────────────────────────────────────
-BUILD_TS="$(date +%Y%m%d.%H%M)"
+BUILD_TS="$(date +%Y%m%d-%H%M)"
 GIT_HASH="$(git rev-parse --short=8 HEAD)"
 APP_NAME="profil"
 APP_VERSION="${APP_NAME}-${BUILD_TS}-${GIT_HASH}"
@@ -38,8 +38,8 @@ dx build --release
 # ── 4. Copy static assets into build output ───────────────────────────────────
 OUT="target/dx/${APP_NAME}/release/web/public"
 echo "Copying static assets → ${OUT}/"
-# cp *.ttf main.css photo.png icon-192.png icon-512.png icon.svg favicon.ico manifest.json sw.js "${OUT}/"
-cp main.css photo.png icon-192.png icon-512.png icon.svg favicon.ico manifest.json sw.js "${OUT}/"
+cp *.ttf main.css photo.png icon-192.png icon-512.png icon.svg favicon.ico manifest.json sw.js log_bridge.js "${OUT}/"
+# cp main.css photo.png icon-192.png icon-512.png icon.svg favicon.ico manifest.json sw.js "${OUT}/"
 
 echo ""
 echo "✓ Build complete — APP_VERSION: ${APP_VERSION}"

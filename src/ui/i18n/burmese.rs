@@ -99,6 +99,7 @@ impl UiI18n for BurmeseUi {
             "bitnok" => "Bitnök (2011–2024.05.08)",
             "telekom" => "Telekom (2022–2024)",
             "freelancer" => "လွတ်လပ်ခေါင်းစဉ် (2024–2025)",
+                        "vortexledger" => "Vortexledger (2018–)",
             // Certificates
             "cert_diploma" => "တက္ကသိုလ်ဘွဲ့လက်မှတ်",
             "cert_pm" => "PM လက်မှတ် (PMCC)",
@@ -127,6 +128,7 @@ impl UiI18n for BurmeseUi {
             "wk_bitnok" => "Bitnök (2011–2024.05.08)",
             "wk_telekom" => "Telekom (2022–2024)",
             "wk_freelancer" => "လွတ်လပ်ခေါင်းစဉ် (2024–2025)",
+                        "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "စီမံခန့်ခွဲသူ",
             "jr_sw_dev" => "ဆော့ဖ်ဝဲဖွံ့ဖြိုးရေးသမား",
@@ -136,6 +138,10 @@ impl UiI18n for BurmeseUi {
             "jr_test_dev" => "စမ်းသပ်မှုဖွံ့ဖြိုးရေးသမား",
             "jr_project_mgr" => "စီမံကိန်းမန်နေဂျာ",
             "jr_tutor" => "ပုဂ္ဂလိကဆရာ",
+                        "jr_idea_creator" => "အိုင်ဒီယာဖန်တီးသူ",
+            "jr_investor" => "ရင်းနှီးမြှုပ်နှံသူ",
+            "jr_trader" => "ကုန်သွယ်သူ",
+            "jr_moderator" => "ဆွေးနွေးညှိနှိုင်းသူ",
             // Projects (Sankey)
             "pj_labor" => "ဓာတ်ခွဲခန်း",
             "pj_erp_system" => "ERP စနစ်",
@@ -171,6 +177,12 @@ impl UiI18n for BurmeseUi {
             "pj_georoute" => "GIS GeoRoute",
             "pj_ref1" => "Open Ledger သင်ကြားမှု (ဟန်ဂေရီ)",
             "pj_ref2" => "ခရစ်ပတို သင်ကြားမှု (အင်္ဂလိပ်)",
+                        "pj_phase1_genesis" => "Bitcoin အစပြုခေတ်",
+            "pj_phase2_altcoins" => "NXT၊ NEM နှင့် Horizon",
+            "pj_phase3_iota" => "IOTA တည်ထောင်ခေတ်",
+            "pj_phase4_rwa" => "Curtly၊ Byteball နှင့် RWA",
+            "pj_phase5_space" => "Vortexledger အစပြုခေတ်",
+            "pj_phase6_stellar" => "Stellar Soroban နှင့် ZSOZSO",
             // Expertise (Sankey)
             "ex_admin" => "စီမံခန့်ခွဲမှု",
             "ex_c_win" => "C win/GUI",
@@ -219,6 +231,7 @@ impl UiI18n for BurmeseUi {
             "tl_java_sdk" => "Sun Java SDK",
             "tl_structured_text" => "Structured Text / LASAL",
             "tl_node_js" => "Node.js",
+                        "tl_digital_skills" => "ကျယ်ပြန့်သော ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှု",
             _ => "",
         }
     }
@@ -261,6 +274,7 @@ impl UiI18n for BurmeseUi {
             "bitnok" => "Blockchain စီမံကိန်းစီမံခန့်ခွဲမှု — VortexLedger",
             "telekom" => "GIS / GeoRoute စီမံခန့်ခွဲမှု",
             "freelancer" => "လွတ်လပ်ခေါင်းစဉ်ရည်ညွှန်းလုပ်ငန်း — superprof.hu, superprof.com",
+                        "vortexledger" => "ဖြန့်ဝေဗဟိုဘဏ် — ZSOZSO, CYBERFORINT",
             "cert_diploma" => "အင်ဂျင်နီယာဘွဲ့",
             "cert_pm" => "စီမံကိန်းစီမံခန့်ခွဲမှုလက်မှတ် — PMCC",
             "cert_sql" => "ဒေတာဘေ့စ်နှင့် SQL အခြေခံသင်တန်း",
@@ -288,6 +302,7 @@ impl UiI18n for BurmeseUi {
             "wk_bitnok" => "Blockchain စီမံကိန်းစီမံခန့်ခွဲမှု — VortexLedger",
             "wk_telekom" => "GIS / GeoRoute စီမံခန့်ခွဲမှု",
             "wk_freelancer" => "လွတ်လပ်ခေါင်းစဉ်ရည်ညွှန်းလုပ်ငန်း",
+                        "wk_vortexledger" => "ဖြန့်ဝေဗဟိုဘဏ် — ZSOZSO, CYBERFORINT",
             // Job role hints
             "jr_admin" => "MOL, Bäko-Hungaria, Telekom",
             "jr_sw_dev" => "Teamcom, Vilati, Mediso, Bosch, Porsche, Sigmatek",
@@ -297,6 +312,10 @@ impl UiI18n for BurmeseUi {
             "jr_test_dev" => "Bosch — ပြတင်းပေါက်မ၊ ထရပ်ကားကိုယ်ထည်ကွန်ပျူတာ",
             "jr_project_mgr" => "Bitnök — Vortexledger",
             "jr_tutor" => "လွတ်လပ်ခေါင်းစဉ် — superprof.hu, superprof.com",
+                        "jr_idea_creator" => "Bitnök — Vortexledger",
+            "jr_investor" => "Bitnök — Vortexledger",
+            "jr_trader" => "Bitnök — Vortexledger",
+            "jr_moderator" => "Vortexledger",
             // Project hints
             "pj_labor" => "MOL AG — ဓာတ်ခွဲခန်းစနစ်",
             "pj_erp_system" => "Bäko-Hungaria — လုပ်ငန်းအရင်းအမြစ်စီစဉ်မှု",
@@ -332,6 +351,12 @@ impl UiI18n for BurmeseUi {
             "pj_georoute" => "Telekom — GIS/GeoRoute စီမံခန့်ခွဲမှု",
             "pj_ref1" => "လွတ်လပ်ခေါင်းစဉ် — ဟန်ဂေရီပုဂ္ဂလိကဆရာ\nhttps://www.superprof.hu/udvozlom-open-ledger-tehat-nyitott-fokonyvek-kezelesere-tanitanam-magyarul-bitcointalk-org-egy-regi-tagja.html",
             "pj_ref2" => "လွတ်လပ်ခေါင်းစဉ် — အမေရိကတွင်ပုဂ္ဂလိကသင်ကြားမှု\nhttps://www.superprof.com/help-you-cryptocurrency-world-any-questions-this-business-since-2011.html",
+                        "pj_phase1_genesis" => "Bitnök — Bitcoin ရှာဖွေတွေ့ရှိမှု၊ Greencoin PoW ဝေဖန်ချက်၊ မိုင်နင်း https://bitcointalk.org/index.php?topic=54222.0",
+            "pj_phase2_altcoins" => "Bitnök — NXT, NEM, Horizon (Estonian blockchain notary စမ်းသပ်မှု)",
+            "pj_phase3_iota" => "Bitnök — IOTA Foundation တည်ထောင်အဖွဲ့ဝင်, M2M ငွေပေးချေမှု, DAG",
+            "pj_phase4_rwa" => "Bitnök — Curtly short blockchain၊ Byteball EMERALD နှင့် CHARM RWA token များ",
+            "pj_phase5_space" => "Vortexledger — Vortexledger အယူအဆ, 3+D, NASA Titan, Venus ဘဝ, Kuiper Belt",
+            "pj_phase6_stellar" => "Vortexledger — Stellar Soroban, ZSOZSO utility token, CYBERFORINT ဖြန့်ဝေငွေကြေး https://zsozso.info/pre-history.html",
             // Expertise hints
             "ex_admin" => "MOL, Bäko-Hungaria, Telekom",
             "ex_c_win" => "Teamcom, Mediso — Windows desktop အက်ပလီကေးရှင်းများ",
@@ -378,6 +403,7 @@ impl UiI18n for BurmeseUi {
             "tl_java_sdk" => "Vilati — Java Native Interface",
             "tl_structured_text" => "Sigmatek — စက်မှုထိန်းချုပ်ကိရိယာ ပရိုဂရမ်ရေးဆွဲခြင်း",
             "tl_node_js" => "Bitnök — ပွင့်လင်းစာရင်းကိရိယာများ",
+                        "tl_digital_skills" => "Bitnök, Vortexledger — blockchain နှင့် စီးပွားရေးတစ်လျှောက် ကျယ်ပြန့်သော ဒစ်ဂျစ်တယ်ကျွမ်းကျင်မှု",
             _ => "",
         }
     }

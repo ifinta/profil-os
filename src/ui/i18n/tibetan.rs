@@ -98,6 +98,7 @@ impl UiI18n for TibetanUi {
             "bitnok" => "Bitnök (2011–2024.05.08)",
             "telekom" => "Telekom (2022–2024)",
             "freelancer" => "རང་དབང་ལས་མི། (2024–2025)",
+                        "vortexledger" => "Vortexledger (2018–)",
             // Certificates
             "cert_diploma" => "སློབ་གྲྭ་ཆེན་མོའི་ལག་ཁྱེར།",
             "cert_pm" => "PM ལག་ཁྱེར (PMCC)",
@@ -126,6 +127,7 @@ impl UiI18n for TibetanUi {
             "wk_bitnok" => "Bitnök (2011–2024.05.08)",
             "wk_telekom" => "Telekom (2022–2024)",
             "wk_freelancer" => "རང་དབང་ལས་མི། (2024–2025)",
+                        "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "འཛིན་སྐྱོང་པ།",
             "jr_sw_dev" => "མཉེན་ཆས་སྒྲིག་པ།",
@@ -135,6 +137,10 @@ impl UiI18n for TibetanUi {
             "jr_test_dev" => "ཚོད་ལྟ་སྒྲིག་པ།",
             "jr_project_mgr" => "ལས་གཞི་འཛིན་སྐྱོང་པ།",
             "jr_tutor" => "སྒེར་གྱི་དགེ་རྒན།",
+                        "jr_idea_creator" => "བསམ་འཆར་གསར་གཏོད་པ།",
+            "jr_investor" => "མ་རྩ་འཇོག་པ་པོ།",
+            "jr_trader" => "ཉོ་ཚོང་པ།",
+            "jr_moderator" => "མཐུན་སྒྲིག་པ།",
             // Projects (Sankey)
             "pj_labor" => "ཚོད་ལྟ་ཁང་།",
             "pj_erp_system" => "ERP མ་ལག",
@@ -170,6 +176,12 @@ impl UiI18n for TibetanUi {
             "pj_georoute" => "GIS GeoRoute",
             "pj_ref1" => "Open Ledger སློབ་ཁྲིད། (ཧུང་གེ་རི)",
             "pj_ref2" => "གསང་བའི་སྤྲོད་སྨཾས་སློབ་ཁྲིད། (དབྱིན་ཇི)",
+                        "pj_phase1_genesis" => "Bitcoin འགོ་འཛུགས།",
+            "pj_phase2_altcoins" => "NXT, NEM དང་ Horizon",
+            "pj_phase3_iota" => "IOTA གསར་འཛུགས་དུས་རབས།",
+            "pj_phase4_rwa" => "Curtly, Byteball དང་ RWA",
+            "pj_phase5_space" => "Vortexledger འགོ་འཛུགས།",
+            "pj_phase6_stellar" => "Stellar Soroban དང་ ZSOZSO",
             // Expertise (Sankey)
             "ex_admin" => "འཛིན་སྐྱོང་།",
             "ex_c_win" => "C win/GUI",
@@ -216,6 +228,7 @@ impl UiI18n for TibetanUi {
             "tl_java_sdk" => "Sun Java SDK",
             "tl_structured_text" => "Structured Text / LASAL",
             "tl_node_js" => "Node.js",
+                        "tl_digital_skills" => "གློག་རྩིས་ལག་རྩལ་རྒྱ་ཆེ།",
             _ => "",
         }
     }
@@ -256,6 +269,7 @@ impl UiI18n for TibetanUi {
             "bitnok" => "སྦྲེལ་མཐུད་ལས་གཞི་འཛིན་སྐྱོང — VortexLedger",
             "telekom" => "GIS / GeoRoute འཛིན་སྐྱོང་།",
             "freelancer" => "རང་དབང་ལས་མི་གཞི་བཞག་ལས་ཀ\nsuperprof.hu, superprof.com",
+                        "vortexledger" => "བགོ་བཤའི་དབུས་དངུལ་ཁང་། — ZSOZSO, CYBERFORINT",
             "cert_diploma" => "ཞིབ་འཇུག་སློབ་དཔོན་གྱི་ལག་ཁྱེར།",
             "cert_pm" => "ལས་གཞི་འཛིན་སྐྱོང་ལག་ཁྱེར — PMCC",
             "cert_sql" => "གཞི་གྲངས་དང་ SQL གཞི་རིམ་སློབ་ཚན།",
@@ -283,6 +297,7 @@ impl UiI18n for TibetanUi {
             "wk_bitnok" => "སྦྲེལ་མཐུད་ལས་གཞི་འཛིན་སྐྱོང — VortexLedger",
             "wk_telekom" => "GIS / GeoRoute འཛིན་སྐྱོང་།",
             "wk_freelancer" => "རང་དབང་ལས་མིའི་དཔེ་དེབ་ལས་ཀ",
+                        "wk_vortexledger" => "བགོ་བཤའི་དབུས་དངུལ་ཁང་། — ZSOZSO, CYBERFORINT",
             // Job role hints
             "jr_admin" => "MOL, Bäko-Hungaria, Telekom",
             "jr_sw_dev" => "Teamcom, Vilati, Mediso, Bosch, Porsche, Sigmatek",
@@ -292,6 +307,10 @@ impl UiI18n for TibetanUi {
             "jr_test_dev" => "Bosch — སྒེའུ་ཁུང་འདེགས་ཆས། ཐོག་འབག་མོ་ཊའི་ལུས་གློག་ཀླད།",
             "jr_project_mgr" => "Bitnök — Vortexledger",
             "jr_tutor" => "རང་དབང་ལས་མི — superprof.hu, superprof.com",
+                        "jr_idea_creator" => "Bitnök — Vortexledger",
+            "jr_investor" => "Bitnök — Vortexledger",
+            "jr_trader" => "Bitnök — Vortexledger",
+            "jr_moderator" => "Vortexledger",
             // Project hints
             "pj_labor" => "MOL AG — ཚོད་ལྟ་ཁང་མ་ལག",
             "pj_erp_system" => "Bäko-Hungaria — ཚོང་ལས་ཐོན་ཁུངས་འཆར་གཞི།",
@@ -327,6 +346,12 @@ impl UiI18n for TibetanUi {
             "pj_georoute" => "Telekom — GIS/GeoRoute འཛིན་སྐྱོང་།",
             "pj_ref1" => "རང་དབང་ལས་མི — ཧུང་གེ་རི་སྒེར་གྱི་དགེ་རྒན\nhttps://www.superprof.hu/udvozlom-open-ledger-tehat-nyitott-fokonyvek-kezelesere-tanitanam-magyarul-bitcointalk-org-egy-regi-tagja.html",
             "pj_ref2" => "རང་དབང་ལས་མི — ཨ་མེ་རི་ཀ་ནང་སྒེར་གྱི་དགེ་རྒན\nhttps://www.superprof.com/help-you-cryptocurrency-world-any-questions-this-business-since-2011.html",
+                        "pj_phase1_genesis" => "Bitnök — Bitcoin discovery, Greencoin PoW critique, mining https://bitcointalk.org/index.php?topic=54222.0",
+            "pj_phase2_altcoins" => "Bitnök — NXT, NEM, Horizon (Estonian blockchain notary experiment)",
+            "pj_phase3_iota" => "Bitnök — IOTA Foundation founding member, M2M payment, DAG",
+            "pj_phase4_rwa" => "Bitnök — Curtly short blockchain, Byteball EMERALD & CHARM RWA tokens",
+            "pj_phase5_space" => "Vortexledger — Vortexledger concept, 3+D, NASA Titan, Venus life, Kuiper Belt",
+            "pj_phase6_stellar" => "Vortexledger — Stellar Soroban, ZSOZSO utility token, CYBERFORINT distributed currency https://zsozso.info/pre-history.html",
             // Expertise hints
             "ex_admin" => "MOL, Bäko-Hungaria, Telekom",
             "ex_c_win" => "Teamcom, Mediso — Windows ཅོག་ངོས་མཉེན་ཆས།",
@@ -373,6 +398,7 @@ impl UiI18n for TibetanUi {
             "tl_java_sdk" => "Vilati — Java Native Interface",
             "tl_structured_text" => "Sigmatek — བཟོ་ལས་ཚོད་འཛིན་སྒྲིག་རིམ།",
             "tl_node_js" => "Bitnök — ཁ་ཕྱེ་དེབ་ཐེར་ལག་ཆ།",
+                        "tl_digital_skills" => "Bitnök, Vortexledger — blockchain དང་དཔལ་འབྱོར་ཁྱབ་ཆེའི་གློག་རྩིས་ལག་རྩལ།",
             _ => "",
         }
     }

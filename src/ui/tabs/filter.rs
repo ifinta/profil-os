@@ -9,7 +9,7 @@ use crate::ui::state::{
 use crate::ui::i18n::{UiI18n, ui_i18n};
 
 const APP_URL: &str = "https://ifinta.github.io/profil/";
-const APP_VERSION: &str = "profil-20260414.1206-54a3133e";
+const APP_VERSION: &str = "profil-20260503.0721-b21fd5fc";
 
 fn render_qr_section(i18n: &dyn UiI18n) -> Element {
     let qr = QrCode::new(APP_URL.as_bytes()).unwrap();

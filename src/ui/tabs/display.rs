@@ -49,7 +49,7 @@ pub fn render_display_tab(s: AppState, i18n: &dyn UiI18n) -> Element {
                 style: "padding: 8px 20px; font-size: 0.9em; font-weight: 600; color: white; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border: none; border-radius: 8px; cursor: pointer; box-shadow: 0 2px 8px rgba(102,126,234,0.3);",
                 onclick: move |_| {
                     let lang = *s.language.read();
-                    if lang == crate::i18n::Language::Tibetan || lang == crate::i18n::Language::Japanese || lang == crate::i18n::Language::Burmese {
+                    if lang == crate::i18n::Language::Tibetan || lang == crate::i18n::Language::Japanese || lang == crate::i18n::Language::Burmese || lang == crate::i18n::Language::Vietnamese {
                         crate::ui::pdf_without_bold::generate_pdf(&s, crate::ui::i18n::ui_i18n(lang).as_ref(), lang);
                     } else {
                         pdf::generate_pdf(&s, crate::ui::i18n::ui_i18n(lang).as_ref(), lang);

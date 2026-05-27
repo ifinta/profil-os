@@ -99,6 +99,7 @@ impl UiI18n for FinnishUi {
             "bitnok" => "Bitnök (2011–2024.05.08)",
             "telekom" => "Telekom (2022–2024)",
             "freelancer" => "Freelancer (2024–2025)",
+                        "vortexledger" => "Vortexledger (2018–)",
             // Certificates
             "cert_diploma" => "Yliopiston tutkinto",
             "cert_pm" => "PM-sertifikaatti (PMCC)",
@@ -127,6 +128,7 @@ impl UiI18n for FinnishUi {
             "wk_bitnok" => "Bitnök (2011–2024.05.08)",
             "wk_telekom" => "Telekom (2022–2024)",
             "wk_freelancer" => "Freelancer (2024–2025)",
+                        "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Järjestelmänvalvoja",
             "jr_sw_dev" => "Ohjelmistokehittäjä",
@@ -136,6 +138,10 @@ impl UiI18n for FinnishUi {
             "jr_test_dev" => "Testikehittäjä",
             "jr_project_mgr" => "Projektipäällikkö",
             "jr_tutor" => "Yksityisopettaja",
+                        "jr_idea_creator" => "Idean luoja",
+            "jr_investor" => "Sijoittaja",
+            "jr_trader" => "Treidaaja",
+            "jr_moderator" => "Moderaattori",
             // Projects (Sankey)
             "pj_labor" => "Laboratorio",
             "pj_erp_system" => "ERP-järjestelmä",
@@ -171,6 +177,12 @@ impl UiI18n for FinnishUi {
             "pj_georoute" => "GIS GeoRoute",
             "pj_ref1" => "Open Ledger -opetus (unkari)",
             "pj_ref2" => "Krypto-opetus (englanti)",
+                        "pj_phase1_genesis" => "Bitcoinin synty",
+            "pj_phase2_altcoins" => "NXT, NEM ja Horizon",
+            "pj_phase3_iota" => "IOTA:n perustamisvaihe",
+            "pj_phase4_rwa" => "Curtly, Byteball ja RWA",
+            "pj_phase5_space" => "Vortexledgerin synty",
+            "pj_phase6_stellar" => "Stellar Soroban ja ZSOZSO",
             // Expertise (Sankey)
             "ex_admin" => "Hallinnointi",
             "ex_c_win" => "C win/GUI",
@@ -219,6 +231,7 @@ impl UiI18n for FinnishUi {
             "tl_java_sdk" => "Sun Java SDK",
             "tl_structured_text" => "Structured Text / LASAL",
             "tl_node_js" => "Node.js",
+                        "tl_digital_skills" => "Laaja digitaalinen osaaminen",
             _ => "",
         }
     }
@@ -261,6 +274,7 @@ impl UiI18n for FinnishUi {
             "bitnok" => "Lohkoketjuprojektinhallinta — VortexLedger",
             "telekom" => "GIS / GeoRoute hallinta",
             "freelancer" => "Freelance-viitetyöt — superprof.hu, superprof.com",
+                        "vortexledger" => "Hajautettu keskuspankki — ZSOZSO, CYBERFORINT",
             "cert_diploma" => "Yliopiston insinööritutkinto",
             "cert_pm" => "Projektinhallinnan sertifikaatti — PMCC",
             "cert_sql" => "Tietokantojen ja SQL:n perusteiden kurssi",
@@ -288,6 +302,7 @@ impl UiI18n for FinnishUi {
             "wk_bitnok" => "Lohkoketjuprojektinhallinta — VortexLedger",
             "wk_telekom" => "GIS / GeoRoute hallinta",
             "wk_freelancer" => "Freelance-viitetyöt",
+                        "wk_vortexledger" => "Hajautettu keskuspankki — ZSOZSO, CYBERFORINT",
             // Job role hints
             "jr_admin" => "MOL, Bäko-Hungaria, Telekom",
             "jr_sw_dev" => "Teamcom, Vilati, Mediso, Bosch, Porsche, Sigmatek",
@@ -297,6 +312,10 @@ impl UiI18n for FinnishUi {
             "jr_test_dev" => "Bosch — Ikkunannostin, Kuorma-auton Body Computer",
             "jr_project_mgr" => "Bitnök — Vortexledger",
             "jr_tutor" => "Freelancer — superprof.hu, superprof.com",
+                        "jr_idea_creator" => "Bitnök — Vortexledger",
+            "jr_investor" => "Bitnök — Vortexledger",
+            "jr_trader" => "Bitnök — Vortexledger",
+            "jr_moderator" => "Vortexledger",
             // Project hints
             "pj_labor" => "MOL AG — laboratoriojärjestelmä",
             "pj_erp_system" => "Bäko-Hungaria — toiminnanohjaus",
@@ -332,6 +351,12 @@ impl UiI18n for FinnishUi {
             "pj_georoute" => "Telekom — GIS/GeoRoute hallinta",
             "pj_ref1" => "Freelancer — unkarilainen yksityisopettaja — https://www.superprof.hu/udvozlom-open-ledger-tehat-nyitott-fokonyvek-kezelesere-tanitanam-magyarul-bitcointalk-org-egy-regi-tagja.html",
             "pj_ref2" => "Freelancer — yksityisopettaja Amerikassa — https://www.superprof.com/help-you-cryptocurrency-world-any-questions-this-business-since-2011.html",
+                        "pj_phase1_genesis" => "Bitnök — Bitcoinin löytö, Greencoin PoW -kritiikki, louhinta https://bitcointalk.org/index.php?topic=54222.0",
+            "pj_phase2_altcoins" => "Bitnök — NXT, NEM, Horizon (virolainen blockchain-notaarikoe)",
+            "pj_phase3_iota" => "Bitnök — IOTA Foundationin perustajajäsen, M2M-maksaminen, DAG",
+            "pj_phase4_rwa" => "Bitnök — Curtly lyhyt lohkoketju, Byteball EMERALD- ja CHARM RWA -tokenit",
+            "pj_phase5_space" => "Vortexledger — Vortexledger-konsepti, 3+D, NASA Titan, Venus-elämä, Kuiperin vyöhyke",
+            "pj_phase6_stellar" => "Vortexledger — Stellar Soroban, ZSOZSO-aputoken, CYBERFORINT-hajautettu valuutta https://zsozso.info/pre-history.html",
             // Expertise hints
             "ex_admin" => "MOL, Bäko-Hungaria, Telekom",
             "ex_c_win" => "Teamcom, Mediso — Windows-työpöytäsovellukset",
@@ -380,6 +405,7 @@ impl UiI18n for FinnishUi {
             "tl_java_sdk" => "Vilati — Java Native Interface",
             "tl_structured_text" => "Sigmatek — teollinen ohjainohjelmointi",
             "tl_node_js" => "Bitnök — avoimen tilikirjan työkalut",
+                        "tl_digital_skills" => "Bitnök, Vortexledger — laaja digitaalinen osaaminen lohkoketju- ja talousalueella",
             _ => "",
         }
     }

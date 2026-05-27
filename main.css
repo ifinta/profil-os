@@ -20,9 +20,16 @@
     font-style: normal;
 }
 
+@font-face {
+    font-family: 'BeVietnamPro';
+    src: url('BeVietnamPro-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
 /* Firefox sometimes only picks up the font if it's in the global font stack */
 body {
-    font-family: sans-serif, 'Jomolhari', 'NotoSerifJP', 'NotoSerifMyanmar';
+    font-family: sans-serif, 'Jomolhari', 'NotoSerifJP', 'NotoSerifMyanmar', 'BeVietnamPro';
 }
 
 * {
@@ -34,7 +41,7 @@ body {
 /* Force the font onto all option tags globally */
 option, select {
     -moz-appearance: none !important; /* Disables the native system-widget look */
-    font-family: 'Jomolhari', 'NotoSerifJP', 'NotoSerifMyanmar', sans-serif !important;
+    font-family: 'Jomolhari', 'NotoSerifJP', 'NotoSerifMyanmar', 'BeVietnamPro', sans-serif !important;
 }
 
 .tibetan-container {
@@ -215,4 +222,44 @@ option.always-burmese {
 
 .always-burmese {
     font-family: 'NotoSerifMyanmar', serif;
+}
+
+.vietnamese-container {
+    font-family: 'BeVietnamPro', sans-serif;
+    font-size: 1.25rem;
+    line-height: 1.7;
+    color: #333;
+}
+
+.vietnamese-container select,
+.vietnamese-container button,
+.vietnamese-container input,
+.vietnamese-container textarea,
+.vietnamese-container option {
+    font-family: 'BeVietnamPro', sans-serif !important;
+    font-weight: normal !important;
+    font-size: 1.1rem !important;
+    line-height: 1.5 !important;
+    color: #333 !important;
+}
+
+select.vietnamese-container,
+select.vietnamese-container option,
+option.always-vietnamese {
+    font-family: 'BeVietnamPro', sans-serif !important;
+}
+
+@-moz-document url-prefix() {
+    select.vietnamese-container {
+        font-family: 'BeVietnamPro', sans-serif !important;
+    }
+}
+
+.vietnamese-container select {
+    font-family: 'BeVietnamPro', sans-serif !important;
+    appearance: none;
+}
+
+.always-vietnamese {
+    font-family: 'BeVietnamPro', sans-serif;
 }

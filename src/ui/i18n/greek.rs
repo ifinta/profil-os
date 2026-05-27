@@ -99,6 +99,7 @@ impl UiI18n for GreekUi {
             "bitnok" => "Bitnök (2011–2024.05.08)",
             "telekom" => "Telekom (2022–2024)",
             "freelancer" => "Ελεύθερος επαγγελματίας (2024–2025)",
+                        "vortexledger" => "Vortexledger (2018–)",
             // Certificates
             "cert_diploma" => "Πανεπιστημιακό δίπλωμα",
             "cert_pm" => "Πιστοποιητικό PM (PMCC)",
@@ -127,6 +128,7 @@ impl UiI18n for GreekUi {
             "wk_bitnok" => "Bitnök (2011–2024.05.08)",
             "wk_telekom" => "Telekom (2022–2024)",
             "wk_freelancer" => "Ελεύθερος επαγγελματίας (2024–2025)",
+                        "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Διαχειριστής",
             "jr_sw_dev" => "Προγραμματιστής λογισμικού",
@@ -136,6 +138,10 @@ impl UiI18n for GreekUi {
             "jr_test_dev" => "Προγραμματιστής δοκιμών",
             "jr_project_mgr" => "Διαχειριστής έργου",
             "jr_tutor" => "Ιδιωτικός δάσκαλος",
+                        "jr_idea_creator" => "Δημιουργός ιδεών",
+            "jr_investor" => "Επενδυτής",
+            "jr_trader" => "Έμπορος",
+            "jr_moderator" => "Συντονιστής",
             // Projects (Sankey)
             "pj_labor" => "Εργαστήριο",
             "pj_erp_system" => "Σύστημα ERP",
@@ -171,6 +177,12 @@ impl UiI18n for GreekUi {
             "pj_georoute" => "GIS GeoRoute",
             "pj_ref1" => "Μαθήματα Open Ledger (ουγγρικά)",
             "pj_ref2" => "Μαθήματα Crypto (αγγλικά)",
+                        "pj_phase1_genesis" => "Γένεση Bitcoin",
+            "pj_phase2_altcoins" => "NXT, NEM και Horizon",
+            "pj_phase3_iota" => "Ιδρυτική περίοδος IOTA",
+            "pj_phase4_rwa" => "Curtly, Byteball και RWA",
+            "pj_phase5_space" => "Γένεση Vortexledger",
+            "pj_phase6_stellar" => "Stellar Soroban και ZSOZSO",
             // Expertise (Sankey)
             "ex_admin" => "Διαχείριση",
             "ex_c_win" => "C win/GUI",
@@ -219,6 +231,7 @@ impl UiI18n for GreekUi {
             "tl_java_sdk" => "Sun Java SDK",
             "tl_structured_text" => "Structured Text / LASAL",
             "tl_node_js" => "Node.js",
+                        "tl_digital_skills" => "Ευρείες ψηφιακές δεξιότητες",
             _ => "",
         }
     }
@@ -261,6 +274,7 @@ impl UiI18n for GreekUi {
             "bitnok" => "Διαχείριση έργου blockchain — VortexLedger",
             "telekom" => "GIS / GeoRoute διαχείριση",
             "freelancer" => "Εργασίες αναφοράς ως ελεύθερος επαγγελματίας\nsuperprof.hu, superprof.com",
+                        "vortexledger" => "Κατανεμημένη Κεντρική Τράπεζα — ZSOZSO, CYBERFORINT",
             "cert_diploma" => "Πανεπιστημιακό πτυχίο μηχανικού",
             "cert_pm" => "Πιστοποιητικό διαχείρισης έργων — PMCC",
             "cert_sql" => "Μάθημα βασικών βάσεων δεδομένων και SQL",
@@ -288,6 +302,7 @@ impl UiI18n for GreekUi {
             "wk_bitnok" => "Διαχείριση έργου blockchain — VortexLedger",
             "wk_telekom" => "GIS / GeoRoute διαχείριση",
             "wk_freelancer" => "Ελεύθερος επαγγελματίας — εργασίες αναφοράς",
+                        "wk_vortexledger" => "Κατανεμημένη Κεντρική Τράπεζα — ZSOZSO, CYBERFORINT",
             // Job role hints
             "jr_admin" => "MOL, Bäko-Hungaria, Telekom",
             "jr_sw_dev" => "Teamcom, Vilati, Mediso, Bosch, Porsche, Sigmatek",
@@ -297,6 +312,10 @@ impl UiI18n for GreekUi {
             "jr_test_dev" => "Bosch — Ηλεκτρικό παράθυρο, Υπολογιστής αμαξώματος φορτηγού",
             "jr_project_mgr" => "Bitnök — Vortexledger",
             "jr_tutor" => "Freelancer — superprof.hu, superprof.com",
+                        "jr_idea_creator" => "Bitnök — Vortexledger",
+            "jr_investor" => "Bitnök — Vortexledger",
+            "jr_trader" => "Bitnök — Vortexledger",
+            "jr_moderator" => "Vortexledger",
             // Project hints
             "pj_labor" => "MOL AG — εργαστηριακό σύστημα",
             "pj_erp_system" => "Bäko-Hungaria — σχεδιασμός επιχειρηματικών πόρων",
@@ -332,6 +351,12 @@ impl UiI18n for GreekUi {
             "pj_georoute" => "Telekom — διαχείριση GIS/GeoRoute",
             "pj_ref1" => "Ελεύθερος επαγγελματίας — Ούγγρος ιδιωτικός δάσκαλος\nhttps://www.superprof.hu/udvozlom-open-ledger-tehat-nyitott-fokonyvek-kezelesere-tanitanam-magyarul-bitcointalk-org-egy-regi-tagja.html",
             "pj_ref2" => "Ελεύθερος επαγγελματίας — Ιδιωτικός δάσκαλος στην Αμερική\nhttps://www.superprof.com/help-you-cryptocurrency-world-any-questions-this-business-since-2011.html",
+                        "pj_phase1_genesis" => "Bitnök — ανακάλυψη του Bitcoin, κριτική στο Greencoin PoW, εξόρυξη https://bitcointalk.org/index.php?topic=54222.0",
+            "pj_phase2_altcoins" => "Bitnök — NXT, NEM, Horizon (εσθονικό πείραμα συμβολαιογραφίας blockchain)",
+            "pj_phase3_iota" => "Bitnök — ιδρυτικό μέλος του IOTA Foundation, πληρωμές M2M, DAG",
+            "pj_phase4_rwa" => "Bitnök — σύντομο blockchain Curtly, tokens RWA Byteball EMERALD και CHARM",
+            "pj_phase5_space" => "Vortexledger — ιδέα Vortexledger, 3+D, NASA Titan, ζωή στην Αφροδίτη, Ζώνη Κάιπερ",
+            "pj_phase6_stellar" => "Vortexledger — Stellar Soroban, utility token ZSOZSO, κατανεμημένο νόμισμα CYBERFORINT https://zsozso.info/pre-history.html",
             // Expertise hints
             "ex_admin" => "MOL, Bäko-Hungaria, Telekom",
             "ex_c_win" => "Teamcom, Mediso — εφαρμογές επιφάνειας εργασίας Windows",
@@ -380,6 +405,7 @@ impl UiI18n for GreekUi {
             "tl_java_sdk" => "Vilati — Java Native Interface",
             "tl_structured_text" => "Sigmatek — βιομηχανικός προγραμματισμός ελεγκτών",
             "tl_node_js" => "Bitnök — εργαλεία ανοικτού βιβλίου",
+                        "tl_digital_skills" => "Bitnök, Vortexledger — ευρείες ψηφιακές δεξιότητες σε blockchain και οικονομία",
             _ => "",
         }
     }

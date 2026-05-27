@@ -13,11 +13,12 @@ pub fn render_app(s: AppState) -> Element {
         Language::Tibetan => "tibetan-container",
         Language::Japanese => "japanese-container",
         Language::Burmese => "burmese-container",
+        Language::Vietnamese => "vietnamese-container",
         _ => "",
     };
     let font_family = match lang {
-        Language::Tibetan | Language::Japanese | Language::Burmese => "",
-        _ => "font-family: sans-serif, 'Jomolhari', 'NotoSerifJP';",
+        Language::Tibetan | Language::Japanese | Language::Burmese | Language::Vietnamese => "",
+        _ => "font-family: sans-serif, 'Jomolhari', 'NotoSerifJP', 'NotoSerifMyanmar', 'BeVietnamPro';",
     };
 
     rsx! {

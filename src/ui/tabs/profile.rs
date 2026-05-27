@@ -14,14 +14,15 @@ fn LanguageSelect(
         (Language::English, "English", ""),
         (Language::Hungarian, "Magyar", ""),
         (Language::German, "Deutsch", ""),
-//        (Language::French, "Français", ""),
-//        (Language::Finnish, "Suomi", ""),
-//        (Language::Spanish, "Español", ""),
-//        (Language::Greek, "Ελληνικά", ""),
-//        (Language::Italian, "Italiano", ""),
-//        (Language::Japanese, "日本語", "always-japanese"),
-//        (Language::Tibetan, "བོད་སྐད།", "always-tibetan"),
-//        (Language::Burmese, "ဗမာစာ", "always-burmese"),
+        (Language::French, "Français", ""),
+        (Language::Finnish, "Suomi", ""),
+        (Language::Spanish, "Español", ""),
+        (Language::Greek, "Ελληνικά", ""),
+        (Language::Italian, "Italiano", ""),
+        (Language::Japanese, "日本語", "always-japanese"),
+        (Language::Tibetan, "བོད་སྐད།", "always-tibetan"),
+        (Language::Burmese, "ဗမာစာ", "always-burmese"),
+        (Language::Vietnamese, "Tiếng Việt", "always-vietnamese"),
     ];
 
     let current_label = languages.iter()
@@ -33,6 +34,7 @@ fn LanguageSelect(
         Language::Tibetan => "tibetan-container",
         Language::Japanese => "japanese-container",
         Language::Burmese => "burmese-container",
+        Language::Vietnamese => "vietnamese-container",
         _ => "",
     };
 
@@ -129,6 +131,7 @@ pub fn render_profile_tab(mut s: AppState, i18n: &dyn UiI18n) -> Element {
         Language::Tibetan => "tibetan-container",
         Language::Japanese => "japanese-container",
         Language::Burmese => "burmese-container",
+        Language::Vietnamese => "vietnamese-container",
         _ => "",
     };
     let role = *s.selected_role.read();

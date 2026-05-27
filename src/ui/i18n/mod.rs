@@ -9,6 +9,7 @@ mod japanese;
 mod spanish;
 mod tibetan;
 mod burmese;
+mod vietnamese;
 
 use crate::i18n::Language;
 use crate::ui::state::{
@@ -26,6 +27,7 @@ use japanese::JapaneseUi;
 use spanish::SpanishUi;
 use tibetan::TibetanUi;
 use burmese::BurmeseUi;
+use vietnamese::VietnameseUi;
 
 const WORKPLACE_KEYS: &[&str] = &[
     "wk_mol", "wk_bako", "wk_teamcom", "wk_vilati", "wk_mediso",
@@ -262,5 +264,6 @@ pub fn ui_i18n(lang: Language) -> Box<dyn UiI18n> {
         Language::Japanese => Box::new(JapaneseUi),
         Language::Tibetan => Box::new(TibetanUi),
         Language::Burmese => Box::new(BurmeseUi),
+        Language::Vietnamese => Box::new(VietnameseUi),
     }
 }
