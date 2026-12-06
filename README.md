@@ -47,5 +47,4 @@ Pages on every push to `main`.
 ## Related Repositories
 
 - [the PWA App](https://ifinta.github.io/profil) — A running version of this App
-- [zsozso-dioxus](https://github.com/ifinta/zsozso-dioxus) — Zsozso Wallet (same PWA bundling pattern)
 - [zsozso-webpage](https://github.com/ifinta/zsozso-webpage) — Iceberg Protocol website
