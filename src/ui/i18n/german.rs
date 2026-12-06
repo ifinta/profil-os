@@ -10,9 +10,10 @@ impl UiI18n for GermanUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "Dipl.-Ing. Maschinenbau, Robotik-Informatik" }
     fn profile_title(&self) -> &'static str { "Software-Entwickler" }
-    fn profile_location(&self) -> &'static str { "Ungarn" }
+    fn profile_location(&self) -> &'static str { "Österreich" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Technische Kenntnisse" }
     fn section_countries(&self) -> &'static str { "Länder" }
@@ -126,8 +127,8 @@ impl UiI18n for GermanUi {
             "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Administrator",
-            "jr_sw_dev" => "Software-Entwickler",
-            "jr_dept_head" => "Abteilungsleiter",
+            "jr_sw_dev" => "Software-Entwickler, Architekt",
+            "jr_dept_head" => "Abteilungsleiter, Systemarchitekt",
             "jr_tester" => "Tester",
             "jr_test_mgr" => "Test-Manager",
             "jr_test_dev" => "Test-Entwickler",
@@ -413,7 +414,7 @@ impl UiI18n for GermanUi {
     fn role_section_label(&self) -> &'static str { "Rolle" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Produktverantwortlicher",
+            "po" => "Senior Open Ledger Architekt",
             "szm" => "Software-Entwickler",
             "tm" => "Testmanager",
             "ca" => "Familienvater",
@@ -424,7 +425,7 @@ impl UiI18n for GermanUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Produktverantwortlicher",
+            "po" => "Senior Open Ledger Architekt",
             "szm" => "Software-Entwickler",
             "tm" => "Testmanager",
             "ca" => "Familienvater",

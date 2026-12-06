@@ -10,9 +10,10 @@ impl UiI18n for BurmeseUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "စက်မှုအင်ဂျင်နီယာဘွဲ့ရ၊ စက်ရုပ်နှင့် သတင်းအချက်အလက်ပညာ" }
     fn profile_title(&self) -> &'static str { "ဆော့ဖ်ဝဲအင်ဂျင်နီယာ" }
-    fn profile_location(&self) -> &'static str { "ဟန်ဂေရီ" }
+    fn profile_location(&self) -> &'static str { "ဩစတြီးယား" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "နည်းပညာကျွမ်းကျင်မှုများ" }
     fn section_countries(&self) -> &'static str { "နိုင်ငံများ" }
@@ -131,8 +132,8 @@ impl UiI18n for BurmeseUi {
                         "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "စီမံခန့်ခွဲသူ",
-            "jr_sw_dev" => "ဆော့ဖ်ဝဲဖွံ့ဖြိုးရေးသမား",
-            "jr_dept_head" => "ဌာနမှူး",
+            "jr_sw_dev" => "ဆော့ဖ်ဝဲဖွံ့ဖြိုးရေးသမား၊ ဗိသုကာပညာရှင်",
+            "jr_dept_head" => "ဌာနမှူး၊ စနစ်ဗိသုကာပညာရှင်",
             "jr_tester" => "စမ်းသပ်သူ",
             "jr_test_mgr" => "စမ်းသပ်မှုမန်နေဂျာ",
             "jr_test_dev" => "စမ်းသပ်မှုဖွံ့ဖြိုးရေးသမား",
@@ -417,7 +418,7 @@ impl UiI18n for BurmeseUi {
     fn role_section_label(&self) -> &'static str { "ရာထူး" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "ထုတ်ကုန်ပိုင်ရှင်",
+            "po" => "စီနီယာ ပွင့်လင်းလယ်ဂျာ ဗိသုကာပညာရှင်",
             "szm" => "ဆော့ဖ်ဝဲအင်ဂျင်နီယာ",
             "tm" => "စမ်းသပ်မှုမန်နေဂျာ",
             "ca" => "မိသားစုဖခင်",
@@ -428,7 +429,7 @@ impl UiI18n for BurmeseUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "ထုတ်ကုန်ပိုင်ရှင်",
+            "po" => "စီနီယာ ပွင့်လင်းလယ်ဂျာ ဗိသုကာပညာရှင်",
             "szm" => "ဆော့ဖ်ဝဲအင်ဂျင်နီယာ",
             "tm" => "စမ်းသပ်မှုမန်နေဂျာ",
             "ca" => "မိသားစုဖခင်",

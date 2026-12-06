@@ -10,9 +10,10 @@ impl UiI18n for HungarianUi {
     fn profile_name(&self) -> &'static str { "Finta István" }
     fn profile_subtitle(&self) -> &'static str { "okl. gépészmérnök, robotinformatikus" }
     fn profile_title(&self) -> &'static str { "Szoftvermérnök" }
-    fn profile_location(&self) -> &'static str { "Magyarország" }
+    fn profile_location(&self) -> &'static str { "Ausztria" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Technikai ismeretek" }
     fn section_countries(&self) -> &'static str { "Országok" }
@@ -126,8 +127,8 @@ impl UiI18n for HungarianUi {
             "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Adminisztrátor",
-            "jr_sw_dev" => "Szoftverfejlesztő",
-            "jr_dept_head" => "Részlegvezető",
+            "jr_sw_dev" => "Szoftverfejlesztő, -építész",
+            "jr_dept_head" => "Részlegvezető, Rendszerépítész",
             "jr_tester" => "Teszter",
             "jr_test_mgr" => "Tesztmenedzser",
             "jr_test_dev" => "Tesztfejlesztő",
@@ -413,7 +414,7 @@ impl UiI18n for HungarianUi {
     fn role_section_label(&self) -> &'static str { "Pozíció" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Termékgazda",
+            "po" => "Szenior Nyílt Főkönyv Építész",
             "szm" => "Szoftvermérnök",
             "tm" => "Tesztmenedzser",
             "ca" => "Családapa",
@@ -424,7 +425,7 @@ impl UiI18n for HungarianUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Termékgazda",
+            "po" => "Szenior Nyílt Főkönyv Építész",
             "szm" => "Szoftvermérnök",
             "tm" => "Tesztmenedzser",
             "ca" => "Családapa",

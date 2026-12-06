@@ -10,9 +10,10 @@ impl UiI18n for TibetanUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "འཁོར་ལོའི་ཞིབ་འཇུག་སློབ་དཔོན། འཕྲུལ་རིག་དང་གནས་ཚུལ་རིག་པ།" }
     fn profile_title(&self) -> &'static str { "མཉེན་ཆས་ཞིབ་འཇུག་པ།" }
-    fn profile_location(&self) -> &'static str { "ཧང་གྷ་རི།" }
+    fn profile_location(&self) -> &'static str { "ཨོ་སི་ཐྲི་ཡ།" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "ལག་རྩལ་ཁྱད་ཆོས།" }
     fn section_countries(&self) -> &'static str { "རྒྱལ་ཁབ།" }
@@ -130,8 +131,8 @@ impl UiI18n for TibetanUi {
                         "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "འཛིན་སྐྱོང་པ།",
-            "jr_sw_dev" => "མཉེན་ཆས་སྒྲིག་པ།",
-            "jr_dept_head" => "ལས་ཁུངས་འགན་འཛིན།",
+            "jr_sw_dev" => "མཉེན་ཆས་སྒྲིག་པ།།བཟོ་བཀོད་པ།",
+            "jr_dept_head" => "ལས་ཁུངས་འགན་འཛིན།།མ་ལག་བཟོ་བཀོད་པ།",
             "jr_tester" => "ཚོད་ལྟ་པ།",
             "jr_test_mgr" => "ཚོད་ལྟ་འཛིན་སྐྱོང་པ།",
             "jr_test_dev" => "ཚོད་ལྟ་སྒྲིག་པ།",
@@ -412,7 +413,7 @@ impl UiI18n for TibetanUi {
     fn role_section_label(&self) -> &'static str { "ལས་གནས།" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "ཐོན་སྐྱེད་བདག་པོ།",
+            "po" => "རྩིས་ཁྲ་ཁ་ཕྱེ་བའི་བཟོ་བཀོད་པ་གཙོ་བོ།",
             "szm" => "མཉེན་ཆས་ཞིབ་འཇུག་པ།",
             "tm" => "ཚོད་ལྟ་འཛིན་སྐྱོང་པ།",
             "ca" => "ཁྱིམ་ཚང་གི་ཕ",
@@ -423,7 +424,7 @@ impl UiI18n for TibetanUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "ཐོན་སྐྱེད་བདག་པོ།",
+            "po" => "རྩིས་ཁྲ་ཁ་ཕྱེ་བའི་བཟོ་བཀོད་པ་གཙོ་བོ།",
             "szm" => "མཉེན་ཆས་ཞིབ་འཇུག་པ།",
             "tm" => "ཚོད་ལྟ་འཛིན་སྐྱོང་པ།",
             "ca" => "ཁྱིམ་ཚང་གི་ཕ",

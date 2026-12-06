@@ -10,9 +10,10 @@ impl UiI18n for JapaneseUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "機械工学修士、ロボティクス＆情報工学" }
     fn profile_title(&self) -> &'static str { "ソフトウェアエンジニア" }
-    fn profile_location(&self) -> &'static str { "ハンガリー" }
+    fn profile_location(&self) -> &'static str { "オーストリア" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "技術スキル" }
     fn section_countries(&self) -> &'static str { "国" }
@@ -131,8 +132,8 @@ impl UiI18n for JapaneseUi {
                         "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "管理者",
-            "jr_sw_dev" => "ソフトウェア開発者",
-            "jr_dept_head" => "部門長",
+            "jr_sw_dev" => "ソフトウェア開発者, アーキテクト",
+            "jr_dept_head" => "部門長, システムアーキテクト",
             "jr_tester" => "テスター",
             "jr_test_mgr" => "テストマネージャー",
             "jr_test_dev" => "テスト開発者",
@@ -417,7 +418,7 @@ impl UiI18n for JapaneseUi {
     fn role_section_label(&self) -> &'static str { "役割" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "プロダクトオーナー",
+            "po" => "シニアオープンレッジャーアーキテクト",
             "szm" => "ソフトウェアエンジニア",
             "tm" => "テストマネージャー",
             "ca" => "家庭の父",
@@ -428,7 +429,7 @@ impl UiI18n for JapaneseUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "プロダクトオーナー",
+            "po" => "シニアオープンレッジャーアーキテクト",
             "szm" => "ソフトウェアエンジニア",
             "tm" => "テストマネージャー",
             "ca" => "家庭の父",

@@ -10,9 +10,10 @@ impl UiI18n for VietnameseUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "Thạc sĩ Kỹ thuật Cơ khí, Robot & Tin học" }
     fn profile_title(&self) -> &'static str { "Kỹ sư phần mềm" }
-    fn profile_location(&self) -> &'static str { "Hungary" }
+    fn profile_location(&self) -> &'static str { "Austria" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Kỹ năng kỹ thuật" }
     fn section_countries(&self) -> &'static str { "Quốc gia" }
@@ -131,8 +132,8 @@ impl UiI18n for VietnameseUi {
             "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Quản trị viên",
-            "jr_sw_dev" => "Lập trình viên phần mềm",
-            "jr_dept_head" => "Trưởng bộ phận",
+            "jr_sw_dev" => "Lập trình viên phần mềm, Kiến trúc sư",
+            "jr_dept_head" => "Trưởng bộ phận, Kiến trúc sư Hệ thống",
             "jr_tester" => "Kiểm thử viên",
             "jr_test_mgr" => "Quản lý kiểm thử",
             "jr_test_dev" => "Lập trình viên kiểm thử",
@@ -418,7 +419,7 @@ impl UiI18n for VietnameseUi {
     fn role_section_label(&self) -> &'static str { "Vai trò" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Chủ sản phẩm",
+            "po" => "Kiến trúc sư Trưởng Sổ cái Mở",
             "szm" => "Kỹ sư phần mềm",
             "tm" => "Quản lý kiểm thử",
             "ca" => "Người cha gia đình",
@@ -429,7 +430,7 @@ impl UiI18n for VietnameseUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Chủ sản phẩm",
+            "po" => "Kiến trúc sư Trưởng Sổ cái Mở",
             "szm" => "Kỹ sư phần mềm",
             "tm" => "Quản lý kiểm thử",
             "ca" => "Người cha gia đình",

@@ -10,9 +10,10 @@ impl UiI18n for FrenchUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "Ingénieur diplômé en génie mécanique, robotique et informatique" }
     fn profile_title(&self) -> &'static str { "Ingénieur logiciel" }
-    fn profile_location(&self) -> &'static str { "Hongrie" }
+    fn profile_location(&self) -> &'static str { "Autriche" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Compétences techniques" }
     fn section_countries(&self) -> &'static str { "Pays" }
@@ -131,8 +132,8 @@ impl UiI18n for FrenchUi {
                         "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Administrateur",
-            "jr_sw_dev" => "Développeur logiciel",
-            "jr_dept_head" => "Chef de département",
+            "jr_sw_dev" => "Développeur logiciel, Architecte",
+            "jr_dept_head" => "Chef de département, Architecte Système",
             "jr_tester" => "Testeur",
             "jr_test_mgr" => "Responsable de tests",
             "jr_test_dev" => "Développeur de tests",
@@ -419,7 +420,7 @@ impl UiI18n for FrenchUi {
     fn role_section_label(&self) -> &'static str { "Rôle" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Responsable produit",
+            "po" => "Architecte Senior Open Ledger",
             "szm" => "Ingénieur logiciel",
             "tm" => "Responsable de tests",
             "ca" => "Père de famille",
@@ -430,7 +431,7 @@ impl UiI18n for FrenchUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Responsable produit",
+            "po" => "Architecte Senior Open Ledger",
             "szm" => "Ingénieur logiciel",
             "tm" => "Responsable de tests",
             "ca" => "Père de famille",

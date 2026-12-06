@@ -1,12 +1,14 @@
-// Change this two rows! No other change in this file is a need.
 var MESSAGE_PREFIX = 'PROFIL';
 var __BASE_PREFIX = '/profil/';
 var APP_NAME = 'profil';
+
+//
+// Change this rows above! No other change in this file is a need.
+
 // The build.sh replaces it with a real APP_VERSION string...
 var APP_VERSION = 'version';
 // Cache version — it is only changes, if a need.
-const CACHE_NAME = APP_VERSION+'-SW-v0.20';
-
+const CACHE_NAME = APP_VERSION+'-SW-v0.23.01';
 function _ts() {
     const d = new Date();
     return d.getFullYear()
@@ -108,11 +110,11 @@ async function _loadAssets() {
     LOG('_loadAssets: cache/memory miss, loading configuration from local Cache Storage…');
 
     var fetchUrl = __BASE_PREFIX + 'index.html';
-    
+
     try {
         var cache = await caches.open(CACHE_NAME);
         var cachedResp = await cache.match(fetchUrl);
-        
+
         if (!cachedResp) {
             ERR('_loadAssets: CRITICAL — index.html is missing from Cache Storage!');
             throw new Error('Application index.html missing from cache storage.');
@@ -120,7 +122,7 @@ async function _loadAssets() {
 
         var appHtml = await cachedResp.text();
         LOG('_loadAssets: application HTML loaded from cache, size:', appHtml.length, 'chars');
-        
+
         __ASSETS = _extractJson(appHtml);
         LOG('_loadAssets: asset extraction complete. Cache is warm and active. ✓');
     } catch (e) {
@@ -141,7 +143,7 @@ function _serveEmbedded(key) {
     }
     var mime = __ASSETS.mime[key] || 'application/octet-stream';
     LOG('_serveEmbedded: serving', key, '(' + mime + ',', data.length, 'base64 chars)');
-    
+
     // Decompress: base64 → gzip bytes → DecompressionStream → raw bytes
     var gzBuf = _b64ToArrayBuffer(data);
     var ds = new DecompressionStream('gzip');
@@ -164,59 +166,61 @@ function _escapeHTML(str) {
 }
 
 function _serve404(message) {
-    // Elegant system logging documenting the intentional transition fallback
-    ERR('_serve404: returning 404 because: a rarely critical update succeded...', message);
-
+    ERR('_serve404: returning 404 because: ', message);
     var safeMessage = _escapeHTML(message);
+    var safeScope = JSON.stringify(__BASE_PREFIX);
+    var safeCachePrefix = JSON.stringify(APP_VERSION + '-SW-');
+
+    var resetScript = '<script>'
+    + 'document.getElementById("sw-reset-link").addEventListener("click", async function(e) {'
+    + '  e.preventDefault();'
+    + '  var targetUrl = new URL(this.href, window.location.href);'
+    + '  try {'
+    + '    var targetScope = new URL(' + safeScope + ', window.location.origin).href;'
+    + '    if ("serviceWorker" in navigator) {'
+    + '      var regs = await navigator.serviceWorker.getRegistrations();'
+    + '      for (var i = 0; i < regs.length; i++) {'
+    + '        if (regs[i].scope === targetScope || regs[i].scope.startsWith(targetScope)) {'
+    + '          await regs[i].unregister();'
+    + '        }'
+    + '      }'
+    + '    }'
+    + '    if ("caches" in window) {'
+    + '      var keys = await caches.keys();'
+    + '      for (var j = 0; j < keys.length; j++) {'
+    + '        if (keys[j].startsWith(' + safeCachePrefix + ') || keys[j] === ' + JSON.stringify(CACHE_NAME) + ') {'
+    + '          await caches.delete(keys[j]);'
+    + '        }'
+    + '      }'
+    + '    }'
+    + '  } catch (err) { console.error("SW cleanup failed:", err); }'
+    + '  targetUrl.searchParams.set("_sw_reset", Date.now());'
+    + '  window.location.replace(targetUrl.toString());'
+    + '});'
+    + '<\/script>';
+
     var html = '<!DOCTYPE html><html><head><meta charset="UTF-8">'
     + '<meta name="viewport" content="width=device-width,initial-scale=1.0">'
-    // 404: az üzenet elején, ahogy kérted
-    + '<title>404: ⚠️ CRITICAL ARCHITECTURE UPDATE COMING...</title>'
-    + '<style>body{display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;'
-    + 'font-family:sans-serif;background:#f5f5f5;color:#333;text-align:center;padding:20px;box-sizing:border-box}'
+    + '<title>404 — Not Found</title>'
+    + '<style>body{display:flex;align-items:center;justify-content:center;height:100vh;margin:0;'
+    + 'font-family:sans-serif;background:#f5f5f5;color:#333;text-align:center}'
     + 'h1{font-size:4em;margin:0;color:#dc3545}p{color:#666;margin:8px 0}'
-    + 'a, .btn{text-decoration:none;font-weight:bold;display:inline-block;margin-top:10px;border-radius:6px;font-size:1rem;border:none;cursor:pointer}'
-    + 'a{color:#17a2b8}'
-    + '.btn-success{background:#28a745;color:#fff;padding:12px 32px;box-shadow:0 4px 6px rgba(0,0,0,0.15);transition:background 0.2s}'
-    + '.btn-success:hover{background:#218838}'
-    + 'ul{text-align:left;max-width:450px;margin:10px auto;padding-left:20px;font-size:0.9em;color:#555;line-height:1.5}'
+    + 'a{color:#17a2b8;text-decoration:none;font-weight:bold;cursor:pointer}'
     + '</style></head><body><div>'
     + '<h1>404</h1>'
-    + '<p style="font-weight:bold;color:#333;margin-bottom:16px;">The sPWA interface is upgrading to a single-stage, fully offline-proof architecture.</p>'
-    + '<p style="max-width:500px;margin:0 auto 12px;font-size:0.95em;">If you experience any unusual behavior or a "Load Failed" error, a legacy background service worker is likely cached.</p>'
-    + '<p style="font-size:0.95em;"><b style="color:#333;">Action Required:</b> Please perform a <b>Hard Reload</b> to force-refresh the system:</p>'
-    + '<ul>'
-    + '  <li>Swipe the app away from your background running tasks, clear your browser\'s local storage/cache, then reopen it. Many THANKs your patience, support, hints, time, ...</li>'
-    + '  <li>If You neeeeds support, or the process above not working - report me the issue, please, ASAP: ifinta@mail.com</li>'
-    + '</ul>'
-    + '<p style="margin:20px 0 10px;font-weight:bold;color:#333;">Or force a clean recovery immediately:</p>'
-    // A szuper zöld gomb
-    + '<button id="purge-cache-btn" class="btn btn-success">⚡ Fix & Reload App Now</button>'
-    + '<p style="font-size:0.8em;color:#777;margin-top:24px;">System Debug Data:</p>'
-    + '<p style="font-size:0.85em;font-family:monospace;word-break:break-all;background:#e9e9e9;padding:10px;border-radius:6px;max-width:90vw;margin:5px auto">' + safeMessage + '</p>'
-    + '<p style="margin-top:24px"><a href="./">← Back to App (Normal request)</a></p>'
-    // A gomb mögötti logikai motor, ami kitakarítja a cache-t
-    + '<script>'
-    + '  document.getElementById("purge-cache-btn").addEventListener("click", function() {'
-    + '    if ("caches" in window) {'
-    + '      caches.keys().then(function(keys) {'
-    + '        return Promise.all(keys.map(function(key) { return caches.delete(key); }));'
-    + '      }).then(function() {'
-    + '        localStorage.clear();'
-    + '        window.location.href = "./";'
-    + '      }).catch(function(err) {'
-    + '        window.location.reload(true);'
-    + '      });'
-    + '    } else {'
-    + '      window.location.reload(true);'
-    + '    }'
-    + '  });'
-    + '</script>'
-    + '</div></body></html>';
+    + '<p>The requested resource was not found.</p>'
+    + '<p style="font-size:0.85em;font-family:monospace;word-break:break-all">' + safeMessage + '</p>'
+    + '<p style="margin-top:24px"><a id="sw-reset-link" href="' + __BASE_PREFIX + '">← Back to app</a></p>'
+    + '</div>'
+    + resetScript
+    + '</body></html>';
 
     return new Response(html, {
         status: 404,
-        headers: { 'Content-Type': 'text/html; charset=utf-8' }
+        headers: {
+            'Content-Type': 'text/html; charset=utf-8',
+            'Cache-Control': 'no-store, no-cache, must-revalidate'
+        }
     });
 }
 
@@ -225,17 +229,16 @@ function _serve404(message) {
 self.addEventListener('install', event => {
     LOG('Install event — triggered for version:', APP_VERSION);
     var fetchUrl = __BASE_PREFIX + 'index.html';
-    
-    self.skipWaiting();
 
     event.waitUntil(
         caches.open(CACHE_NAME).then(function(cache) {
             LOG('Install: pre-caching application index.html from network:', fetchUrl);
             return cache.add(fetchUrl);
         }).then(function() {
-            LOG('Install: asset pre-caching successful, waiting for user signal ✓');
+            LOG('Install: asset pre-caching successful, activating new Service Worker ✓');
         }).catch(function(e) {
             ERR('Install: pre-caching CRITICAL FAILURE —', e.message);
+            throw e;
         })
     );
 });
@@ -249,7 +252,8 @@ self.addEventListener('activate', event => {
     // 2. Then proceed with cleanup and notifications
     event.waitUntil(
         caches.keys().then(keys => {
-            const old = keys.filter(k => k !== CACHE_NAME);
+            // kizárólag a saját app korábbi cache verzióit törli):
+            const old = keys.filter(k => k.startsWith(APP_NAME + '-') && k !== CACHE_NAME);
             LOG('Existing caches:', keys, '| Deleting:', old);
             const isUpdate = old.length > 0;
             return Promise.all(old.map(k => {
@@ -265,7 +269,7 @@ self.addEventListener('activate', event => {
                 return self.clients.matchAll({ type: 'window' }).then(clients => {
                     LOG('Activate: sending update notification to', clients.length, 'client(s)');
                     clients.forEach(c => {
-                        c.postMessage({ type: '__'+MESSAGE_PREFIX+'_SW_UPDATED' });
+                        c.postMessage({ type: '__' + MESSAGE_PREFIX + '_SW_UPDATED' });
                         LOG('Activate: notified client', c.id);
                     });
                     LOG('Update detected — notified', clients.length, 'client(s) to reload');
@@ -307,7 +311,7 @@ self.addEventListener('fetch', function(event) {
             })
         );
         return;
-    }    
+    }
 
     // Strip the base prefix to get the embedded-asset key.
     var relative = url.pathname;
@@ -315,6 +319,9 @@ self.addEventListener('fetch', function(event) {
         relative = relative.substring(__BASE_PREFIX.length);
     } else if (relative.startsWith('/')) {
         relative = relative.substring(1);
+    }
+    if (!relative || relative === '' || relative.endsWith('/')) {
+        relative = 'index.html';
     }
 
     event.respondWith(

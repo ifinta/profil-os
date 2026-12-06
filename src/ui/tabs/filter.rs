@@ -9,7 +9,7 @@ use crate::ui::state::{
 use crate::ui::i18n::{UiI18n, ui_i18n};
 
 const APP_URL: &str = "https://ifinta.github.io/profil/";
-const APP_VERSION: &str = "profil-20260503.0721-b21fd5fc";
+const APP_VERSION: &str = "profil-app-20261206-1622-375780c1";
 
 fn render_qr_section(i18n: &dyn UiI18n) -> Element {
     let qr = QrCode::new(APP_URL.as_bytes()).unwrap();
@@ -42,6 +42,16 @@ fn render_qr_section(i18n: &dyn UiI18n) -> Element {
             // PWA install hint
             p { style: "margin: 0; color: #888; font-size: 0.82em; line-height: 1.5; font-style: italic;",
                 "{hint}"
+            }
+
+            // non working link - to test 404 ...
+            div { style: "margin-bottom: 7px;",
+                a {
+                    href: "./notexists.html",
+                    target: "_blank",
+                    style: "color: grey; font-size: 0.75em; font-weight: 400; text-decoration: underline;",
+                    "to test 404"
+                }
             }
         }
     }

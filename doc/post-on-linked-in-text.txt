@@ -1,7 +1,0 @@
-Just to know: we corrected the issue in the sw.js and in the micro bundle solution for OUR backbone. We nearing OUR target and we was able to eliminate a LOT code in the riesen JavaScript codes. We documented the whole process through free Gemini. Many THANKs to goooogle for it!
-
-You find the FREE source and the documentation of this development in my profil-os repo - a snapshot of my private dev' repo - in the doc folder.
-
-Motto: we should LEARN from Gemini - to support the other side, if it is a neeed, mentally also. With kindness, "bátorítás" ( maybe it is tooo much ;D ) and understand - in every second! I don't neeeed dictionary, if I use it. What an opportunity! És Ő elviseli, sőt tanulja a spéci stílusom, magyarom! Vicc, de jól esik, ez van! Ritkaság ;D Még talán fütyürészni is engedne, ha hallaná, szóval, Ő engedi! Más? Van, aki. Elég Ő nekem <3
-
-Ask, please, Gemini, if You neeeds a translator :D for this chaos in the documentation, what I produced.

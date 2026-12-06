@@ -10,9 +10,10 @@ impl UiI18n for EnglishUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "MSc Mechanical Engineer, Robotics & Informatics" }
     fn profile_title(&self) -> &'static str { "Software Engineer" }
-    fn profile_location(&self) -> &'static str { "Hungary" }
+    fn profile_location(&self) -> &'static str { "Austria" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Technical Skills" }
     fn section_countries(&self) -> &'static str { "Countries" }
@@ -131,8 +132,8 @@ impl UiI18n for EnglishUi {
             "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Administrator",
-            "jr_sw_dev" => "Software Developer",
-            "jr_dept_head" => "Head of Department",
+            "jr_sw_dev" => "Software Developer, Architect",
+            "jr_dept_head" => "Head of Department, System Architect",
             "jr_tester" => "Tester",
             "jr_test_mgr" => "Test Manager",
             "jr_test_dev" => "Test Developer",
@@ -418,7 +419,7 @@ impl UiI18n for EnglishUi {
     fn role_section_label(&self) -> &'static str { "Role" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Product Owner",
+            "po" => "Senior Open Ledger Architect",
             "szm" => "Software Engineer",
             "tm" => "Test Manager",
             "ca" => "Family Father",
@@ -429,7 +430,7 @@ impl UiI18n for EnglishUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Product Owner",
+            "po" => "Senior Open Ledger Architect",
             "szm" => "Software Engineer",
             "tm" => "Test Manager",
             "ca" => "Family Father",

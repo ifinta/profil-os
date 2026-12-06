@@ -227,7 +227,13 @@ pub fn render_profile_tab(mut s: AppState, i18n: &dyn UiI18n) -> Element {
             div { style: "display: flex; align-items: center; gap: 10px;",
                 span { style: "font-size: 1.2em;", "\u{260E}" }
                 span { style: "color: #555; font-size: 0.95em;",
-                    "{i18n.profile_phone()}"
+                    "{i18n.profile_phone_hu()}"
+                }
+            }
+            div { style: "display: flex; align-items: center; gap: 10px;",
+                span { style: "font-size: 1.2em;", "\u{260E}" }
+                span { style: "color: #555; font-size: 0.95em;",
+                    "{i18n.profile_phone_at()}"
                 }
             }
         }

@@ -1,5 +1,4 @@
 # todo:
-át kéne ezt már dolgoztatni a copilottal... el ne hidd, ami itt épp van!
 
 ## The content should be changed, extended:
 - a cetlikét is előkeresni - onnan is checkbox ötleteket integrálni. PDF-en jelenjen meg tönören apróbetűvel a sok checkbox...
@@ -24,7 +23,12 @@ végignézni a Coin-okat, Helium, ... és írni mit tettem velük
 kutatási fázis. befektetőket keresek...
 
 gyengéim:
- - törölve innen is - báááár, már az egész világ tudhatja, no... pont itt maradt ez, az előző snapshot-ban ;D ... tehát nem tiktok ... 
+- stresszben én a blokkolós típus vagyok (éppezért tervezek, todo-t készítek (hajnali munka - egyedül. ötleteléssel), pihenőket iktatok közbe, elvonulok olyankor máshová (vannak akik ezt félreértik - berágtam rá, felkaptam a vizet... de nem. leblokkolok és képtelen vagyok gondolkodni. Lenyugszom (zibi-zabi olyankor segít, de meghízok rettentően) és esnek be a gondolatok), ... hogy ne kerüljek stresszbe. Nálam a presszionálós management nem jön be, legfeljebb belebetegedhetek, de ez az emberek harmadára éppúgy igaz - háromféle stressz-típus létezik a világban és se kevesebb, se több (a szorgos (a szerencsés), az agresszív (Mr. Trump) és a leblokkolós (mint én, meg pár barátom))
+- nem szeretek szerepelni (szeretnék, na ja, de nem az a típus vagyok itt sem - nem vagyok magamutogató, legfeljebb irigykedek - de ott azok a szerencsések, akik a stresszben a szorgosak (vagy akik agresszívvá válnak = Mr. Trump)
+- gyenge a marketing-ben a jártasságom, tehetségem - nem tudom jól eladni magam (de hallgatok a kritikára, azt komolyan veszem, és képes vagyok változni, változtatni)
+- rosszkor lépek - gyorsabb vagyok, mint a market (a valós reakciója a market-nek jóval később következik be - előre látom a problémát/lehetőséget). De ezért vagyok jó "..."(google) befektető/invesztor/ötletgazda - jó kontroll mellett.
+- "lassú" vagyok, mert érteni szeretném, amit teszek, akár a user-t is érteni akarom - túl minőségi megoldást akarok szállítani - a jó kontroll ezt szűrni/korlátozni tudja
+- a fejlesztés elején elgubancolom a kódot, tudom - de kicsi később megtalálom, amit keresek és rendezem azt (manapság mindkettőben az AI (copilot) van a segítségemre
 
 ## simple steps:
 

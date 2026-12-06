@@ -10,9 +10,10 @@ impl UiI18n for FinnishUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "Konetekniikan diplomi-insinööri, robotiikka ja tietotekniikka" }
     fn profile_title(&self) -> &'static str { "Ohjelmistoinsinööri" }
-    fn profile_location(&self) -> &'static str { "Unkari" }
+    fn profile_location(&self) -> &'static str { "Itävalta" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Tekniset taidot" }
     fn section_countries(&self) -> &'static str { "Maat" }
@@ -131,8 +132,8 @@ impl UiI18n for FinnishUi {
                         "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Järjestelmänvalvoja",
-            "jr_sw_dev" => "Ohjelmistokehittäjä",
-            "jr_dept_head" => "Osastopäällikkö",
+            "jr_sw_dev" => "Ohjelmistokehittäjä, Arkkitehti",
+            "jr_dept_head" => "Osastopäällikkö, Järjestelmäarkkitehti",
             "jr_tester" => "Testaaja",
             "jr_test_mgr" => "Testauspäällikkö",
             "jr_test_dev" => "Testikehittäjä",
@@ -419,7 +420,7 @@ impl UiI18n for FinnishUi {
     fn role_section_label(&self) -> &'static str { "Rooli" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Tuoteomistaja",
+            "po" => "Vanhempi Avoimen Kirjanpidon Arkkitehti",
             "szm" => "Ohjelmistoinsinööri",
             "tm" => "Testauspäällikkö",
             "ca" => "Perheen isä",
@@ -430,7 +431,7 @@ impl UiI18n for FinnishUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Tuoteomistaja",
+            "po" => "Vanhempi Avoimen Kirjanpidon Arkkitehti",
             "szm" => "Ohjelmistoinsinööri",
             "tm" => "Testauspäällikkö",
             "ca" => "Perheen isä",

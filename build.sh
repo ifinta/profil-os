@@ -1,57 +1,82 @@
 #!/usr/bin/env bash
-# build.sh — build profil and prepare output for deployment
+# build.sh — build the app and create deployment bundle
 #
-# What it does:
-#   1. Stamps sw.js and rust code because of the new version
-#   2. Runs `dx build --release`
-#   3. Copies static assets into the build output
+# Pipeline:
+#   1. Run `dx build --release --platform web --features web`
+#   2. Stage output into dist/ (preserves manually-added files like gun.js)
+#   3. Stamp a fresh APP_VERSION into dist/<app>/sw.js and dist/<app>/index.html
+#   4. Run bundle.js to create the deployment in deploy/<prefix>/
 #
 # Usage:
-#   ./build.sh          — full build
-#   ./build.sh --dry    — print the new VERSION without building
+#   ./build.sh          — build + bundle for live server
+#   ./build.sh -ghpages — build + bundle for GitHub Pages
+#   ./build.sh --dry    — print the new APP_VERSION without building
+APP_NAME="profil"
+PREFIX="profil"
 
 set -euo pipefail
 
 DRY=false
-[[ "${1:-}" == "--dry" ]] && DRY=true
+GHPAGES=false
+for arg in "$@"; do
+  case "$arg" in
+    --dry) DRY=true ;;
+    -ghpages) GHPAGES=true ;;
+  esac
+done
 
 # ── 1. Generate CACHE_NAME ────────────────────────────────────────────────────
 BUILD_TS="$(date +%Y%m%d-%H%M)"
 GIT_HASH="$(git rev-parse --short=8 HEAD)"
-APP_NAME="profil"
-APP_VERSION="${APP_NAME}-${BUILD_TS}-${GIT_HASH}"
-SW_FILE="sw.js"
-FILTER_RS="src/ui/tabs/filter.rs"
+
+if $GHPAGES; then
+  APP_VERSION="${APP_NAME}-gh-${BUILD_TS}-${GIT_HASH}"
+else
+  APP_VERSION="${APP_NAME}-app-${BUILD_TS}-${GIT_HASH}"
+fi
 
 echo "APP_VERSION → ${APP_VERSION}"
 $DRY && exit 0
 
-# ── 2. Stamp CACHE_NAME into sw.js ───────────────────────────────────────────
-sed -i "s|.*var APP_VERSION =.*|var APP_VERSION = '${APP_VERSION}';|"  "${SW_FILE}"
-sed -i "s|^const APP_VERSION:.*|const APP_VERSION: \&str = \"${APP_VERSION}\";|" "${FILTER_RS}"
-echo "Stamped ${SW_FILE} and ${FILTER_RS}"
+# ── 2. Stamp CACHE_NAME into Rust source too ───────────────────────────────────────────
+sed -i "s|^const APP_VERSION:.*|const APP_VERSION: \&str = \"${APP_VERSION}\";|" "src/ui/tabs/filter.rs"
+echo "Stamped src/ui/tabs/filter.rs"
 
-# ── 3. Build ──────────────────────────────────────────────────────────────────
-echo "Running: dx build --release"
-dx build --release
+# ── 2. Build ──────────────────────────────────────────────────────────────────
+echo "Running: dx build --release --platform web --features web"
+dx build --release --platform web --features web
 
-# ── 4. Copy static assets into build output ───────────────────────────────────
-OUT="target/dx/${APP_NAME}/release/web/public"
-echo "Copying static assets → ${OUT}/"
-cp *.ttf main.css photo.png icon-192.png icon-512.png icon.svg favicon.ico manifest.json sw.js log_bridge.js "${OUT}/"
-# cp main.css photo.png icon-192.png icon-512.png icon.svg favicon.ico manifest.json sw.js "${OUT}/"
+# ── 3. Stage to dist ──────────────────────────────────────────────────
+DX_OUT="target/dx/${APP_NAME}/release/web/public"
+DIST_DIR="dist/${PREFIX}"
+
+echo "Staging ${DX_OUT}/ → ${DIST_DIR}/"
+rm -rf "${DIST_DIR}/assets"
+mkdir -p "${DIST_DIR}/assets"
+cp -r "${DX_OUT}/." "${DIST_DIR}/"
+rm -rf "${DX_OUT}"
+
+# Copy root static assets into dist (in CI there is no persistent dist/)
+cp sw.js manifest.json favicon.ico icon-192.png icon-512.png \
+   *.ttf main.css photo.png icon.svg log_bridge.js \
+   "${DIST_DIR}/"
+
+# ── 4. Stamp CACHE_NAME ──────────────────────────────────────────────────────
+sed -i "s|.*var APP_VERSION =.*|var APP_VERSION = '${APP_VERSION}';|" "${DIST_DIR}/sw.js"
+echo "Stamped ${DIST_DIR}/sw.js"
+
+sed -i "s|window.__APP_VERSION = '[^']*'|window.__APP_VERSION = '${APP_VERSION}'|" "${DIST_DIR}/index.html"
+echo "Stamped ${DIST_DIR}/index.html"
+
+# ── 5. Bundle for deployment ─────────────────────────────────────────────────
+echo "Running: node bundle.js ${DIST_DIR} deploy ${PREFIX}"
+node bundle.js "${DIST_DIR}" deploy "${PREFIX}"
+
+echo ""
+echo "Copying icons and manifest file to deploy folder"
+cp manifest.json favicon.ico icon-192.png "deploy/${PREFIX}/"
 
 echo ""
 echo "✓ Build complete — APP_VERSION: ${APP_VERSION}"
-echo "  Output: ${OUT}/"
-
-# ── 5. Bundle for offline PWA ─────────────────────────────────────────────────
-echo ""
-echo "Bundling for offline PWA deployment…"
-node bundle.js "${OUT}" deploy "${APP_NAME}"
-rm -rf "${OUT}/"
-
-# ── 6. Copy icons, manifest file into deploy folder ───────────────────────────
-echo ""
-echo "  Copying icons, manifest → deploy/${APP_NAME}/"
-cp icon-192.png favicon.ico manifest.json "deploy/${APP_NAME}/"
+echo "  Deploy from: deploy/${PREFIX}/"
+echo "  Test:        npx serve deploy/ -l 8080  →  http://localhost:8080/${PREFIX}/"

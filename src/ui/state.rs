@@ -124,12 +124,12 @@ pub struct ProjectEntry {
 
 pub const PROJECT_EXPERIENCE: &[ProjectEntry] = &[
     // ── Vortexledger ──
-    // ProjectEntry { company_key: "vortexledger", date_interval: "2018–2026", project_key: "pj_phase5_space",
-    //     job_role_keys: &["jr_project_mgr", "jr_idea_creator", "jr_investor", "jr_trader", "jr_sw_dev", "jr_tester", "jr_test_mgr", "jr_admin"],
-    //     skill_keys: &["cryptocurrencies"], tool_keys: &["tl_digital_skills"] },
-    // ProjectEntry { company_key: "vortexledger", date_interval: "2026–", project_key: "pj_phase6_stellar",
-    //     job_role_keys: &["jr_project_mgr", "jr_idea_creator", "jr_investor", "jr_trader", "jr_moderator", "jr_sw_dev", "jr_tester", "jr_test_mgr", "jr_admin"],
-    //     skill_keys: &["cryptocurrencies", "rust"], tool_keys: &["tl_digital_skills"] },
+    ProjectEntry { company_key: "vortexledger", date_interval: "2018–2026", project_key: "pj_phase5_space",
+         job_role_keys: &["jr_project_mgr", "jr_idea_creator", "jr_investor", "jr_trader", "jr_sw_dev", "jr_tester", "jr_test_mgr", "jr_admin"],
+         skill_keys: &["cryptocurrencies"], tool_keys: &["tl_digital_skills"] },
+    ProjectEntry { company_key: "vortexledger", date_interval: "2026–", project_key: "pj_phase6_stellar",
+         job_role_keys: &["jr_project_mgr", "jr_idea_creator", "jr_investor", "jr_trader", "jr_moderator", "jr_sw_dev", "jr_tester", "jr_test_mgr", "jr_admin"],
+         skill_keys: &["cryptocurrencies", "rust"], tool_keys: &["tl_digital_skills"] },
 
     // ── Bitnök ──
     ProjectEntry { company_key: "bitnok", date_interval: "2011–2013", project_key: "pj_phase1_genesis",

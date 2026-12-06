@@ -56,7 +56,8 @@ pub trait UiI18n {
     fn profile_title(&self) -> &'static str;
     fn profile_location(&self) -> &'static str;
     fn profile_email(&self) -> &'static str;
-    fn profile_phone(&self) -> &'static str;
+    fn profile_phone_hu(&self) -> &'static str;
+    fn profile_phone_at(&self) -> &'static str;
 
     // Filter tab section headers
     fn section_skills(&self) -> &'static str;
@@ -141,7 +142,8 @@ pub trait UiI18n {
         simple.insert("profile_title".into(), json!(self.profile_title()));
         simple.insert("profile_location".into(), json!(self.profile_location()));
         simple.insert("profile_email".into(), json!(self.profile_email()));
-        simple.insert("profile_phone".into(), json!(self.profile_phone()));
+        simple.insert("profile_phone_hu".into(), json!(self.profile_phone_hu()));
+        simple.insert("profile_phone_at".into(), json!(self.profile_phone_at()));
         simple.insert("section_skills".into(), json!(self.section_skills()));
         simple.insert("section_countries".into(), json!(self.section_countries()));
         simple.insert("section_languages".into(), json!(self.section_languages()));

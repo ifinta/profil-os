@@ -10,9 +10,10 @@ impl UiI18n for SpanishUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "Ingeniero mecánico, robótica e informática" }
     fn profile_title(&self) -> &'static str { "Ingeniero de software" }
-    fn profile_location(&self) -> &'static str { "Hungría" }
+    fn profile_location(&self) -> &'static str { "Austria" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Habilidades técnicas" }
     fn section_countries(&self) -> &'static str { "Países" }
@@ -131,8 +132,8 @@ impl UiI18n for SpanishUi {
                         "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Administrador",
-            "jr_sw_dev" => "Desarrollador de software",
-            "jr_dept_head" => "Jefe de departamento",
+            "jr_sw_dev" => "Desarrollador de software, Arquitecto",
+            "jr_dept_head" => "Jefe de departamento, Arquitecto de Sistemas",
             "jr_tester" => "Probador",
             "jr_test_mgr" => "Responsable de pruebas",
             "jr_test_dev" => "Desarrollador de pruebas",
@@ -419,7 +420,7 @@ impl UiI18n for SpanishUi {
     fn role_section_label(&self) -> &'static str { "Rol" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Responsable de producto",
+            "po" => "Arquitecto Senior de Ledger Abierto",
             "szm" => "Ingeniero de software",
             "tm" => "Responsable de pruebas",
             "ca" => "Padre de familia",
@@ -430,7 +431,7 @@ impl UiI18n for SpanishUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Responsable de producto",
+            "po" => "Arquitecto Senior de Ledger Abierto",
             "szm" => "Ingeniero de software",
             "tm" => "Responsable de pruebas",
             "ca" => "Padre de familia",

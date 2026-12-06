@@ -112,9 +112,10 @@ fn build_pdf_html(s: &AppState, i18n: &dyn UiI18n) -> String {
 
     // Contact
     html.push_str(&format!(
-        "<p style=\"margin: 0 0 4px; font-size: 18px; color: #555;\">✉ {} &nbsp; ☎ {}</p>",
+        "<p style=\"margin: 0 0 4px; font-size: 18px; color: #555;\">✉ {} &nbsp; ☎ {} &nbsp; ☎ {}</p>",
         esc(i18n.profile_email()),
-        esc(i18n.profile_phone())
+        esc(i18n.profile_phone_hu()),
+        esc(i18n.profile_phone_at())
     ));
 
     // Target

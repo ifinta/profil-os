@@ -10,9 +10,10 @@ impl UiI18n for GreekUi {
     fn profile_name(&self) -> &'static str { "István Finta" }
     fn profile_subtitle(&self) -> &'static str { "Διπλ. Μηχανολόγος Μηχανικός, Ρομποτική & Πληροφορική" }
     fn profile_title(&self) -> &'static str { "Μηχανικός Λογισμικού" }
-    fn profile_location(&self) -> &'static str { "Ουγγαρία" }
+    fn profile_location(&self) -> &'static str { "Αυστρία" }
     fn profile_email(&self) -> &'static str { "istvan_finta@yahoo.com" }
-    fn profile_phone(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_hu(&self) -> &'static str { "+36 70 343 9517" }
+    fn profile_phone_at(&self) -> &'static str { "+43 677 618 23243" }
 
     fn section_skills(&self) -> &'static str { "Τεχνικές δεξιότητες" }
     fn section_countries(&self) -> &'static str { "Χώρες" }
@@ -131,8 +132,8 @@ impl UiI18n for GreekUi {
                         "wk_vortexledger" => "Vortexledger (2018–)",
             // Job roles (Sankey)
             "jr_admin" => "Διαχειριστής",
-            "jr_sw_dev" => "Προγραμματιστής λογισμικού",
-            "jr_dept_head" => "Διευθυντής τμήματος",
+            "jr_sw_dev" => "Προγραμματιστής λογισμικού, Αρχιτέκτονας",
+            "jr_dept_head" => "Διευθυντής τμήματος, Αρχιτέκτονας Συστημάτων",
             "jr_tester" => "Δοκιμαστής",
             "jr_test_mgr" => "Υπεύθυνος δοκιμών",
             "jr_test_dev" => "Προγραμματιστής δοκιμών",
@@ -419,7 +420,7 @@ impl UiI18n for GreekUi {
     fn role_section_label(&self) -> &'static str { "Ρόλος" }
     fn role_label(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Υπεύθυνος Προϊόντος",
+            "po" => "Αρχιτέκτονας Senior Open Ledger",
             "szm" => "Μηχανικός Λογισμικού",
             "tm" => "Υπεύθυνος Δοκιμών",
             "ca" => "Πατέρας οικογένειας",
@@ -430,7 +431,7 @@ impl UiI18n for GreekUi {
     }
     fn role_title(&self, key: &str) -> &'static str {
         match key {
-            "po" => "Υπεύθυνος Προϊόντος",
+            "po" => "Αρχιτέκτονας Senior Open Ledger",
             "szm" => "Μηχανικός Λογισμικού",
             "tm" => "Υπεύθυνος Δοκιμών",
             "ca" => "Πατέρας οικογένειας",
